@@ -1,6 +1,6 @@
 # Smakota
 
-**Smakota** (Ukrainian: *Смакота*, "deliciousness") is a free, single-file web app for Ukrainian cuisine. It recommends what to eat each day, tracks what you actually ate, counts calories and shows reports, favorites and seasonal forecasts. Everything runs in your browser. There is no backend, no account and no tracking.
+**Smakota** (Ukrainian: *Смакота*, "deliciousness") is a free, single-file web app for Ukrainian cuisine. It recommends what to eat each day, tracks what you actually ate, counts calories and shows reports, favorites and seasonal forecasts. Everything runs in your browser.
 
 It is one self-contained `index.html`, ready to host on **GitHub Pages**.
 
@@ -50,6 +50,9 @@ The daily target is approximate. It uses the Mifflin–St Jeor formula with a mo
 - If cookies are unavailable (for example, when a page is opened from a `file://` path), the app falls back to `localStorage`.
 - Nothing is sent to any server.
 - Cookies are shared by every page on the same domain, so keep a backup. The app reminds you at the end of each month.
+
+- **⚠️ Maximum local privacy:** The file makes no network requests on its own, though `<head>` includes SEO metadata pointing to the hosted URL (`canonical`, `og:url`, and `schema.org` JSON-LD). For strict offline isolation, download `index.html`, remove those metadata tags, and open the file locally via `file://`.
+
 
 ## Backup, restore and history import
 
