@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Смакота — меню української кухні, калорії та розумний підбір страв</title>
+<meta name="description" content="Безкоштовний сервіс української кухні: меню на день з борщем, варениками та дерунами, розумний підбір страв за історією, облік калорій, режими схуднення й набору маси, звіти та прогноз за сезонами.">
+<meta name="keywords" content="українська кухня, меню на день, борщ, вареники, калорії, схуднення, набір маси, щоденник харчування, Ukrainian cuisine">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#b3122b">
+<link rel="canonical" href="https://slovjinika.github.io/smakota/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3122b'/%3E%3Cpath d='M8 8l16 16M24 8L8 24' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Смакота — меню української кухні">
+<meta property="og:description" content="Що з’їсти сьогодні: розумний підбір страв, калорії, звіти та прогноз за сезонами.">
+<meta property="og:url" content="https://slovjinika.github.io/smakota/">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Смакота","description":"Меню української кухні, облік калорій і розумний підбір страв","applicationCategory":"HealthApplication","inLanguage":["uk","en"],"operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"},"url":"https://slovjinika.github.io/smakota/"}</script>
+<style>
+:root{--bg:#f3f4f1;--cd:#fff;--tx:#1c1b1f;--mu:#68686f;--ln:#d9dad4;--rd:#b3122b;--on:#fff;--gd:#e8b923;--ok:#1f7a45}
+:root[data-th=d]{--bg:#282a36;--cd:#343746;--tx:#f8f8f2;--mu:#a9b0d0;--ln:#44475a;--rd:#ff79c6;--on:#282a36;--gd:#f1fa8c;--ok:#50fa7b}
+/* додаткові світлі теми */
+:root[data-th=cb]{--bg:#eef3fb;--cd:#fff;--tx:#14213d;--mu:#5a6783;--ln:#d3dcee;--rd:#1f5fbf;--on:#fff;--gd:#f2c230;--ok:#1f7a45;--wn:#b3122b}
+:root[data-th=sf]{--bg:#fbf3cf;--cd:#fffdf2;--tx:#2b2a1e;--mu:#6b6745;--ln:#e8dfa8;--rd:#b45309;--on:#fff;--gd:#e8b923;--ok:#1f7a45;--wn:#b3122b}
+:root[data-th=mt]{--bg:#eaf6f0;--cd:#fff;--tx:#17302a;--mu:#53706a;--ln:#cfe5da;--rd:#0f7a5c;--on:#fff;--gd:#e8b923;--ok:#0f7a5c;--wn:#b3122b}
+:root[data-th=lv]{--bg:#f3effa;--cd:#fff;--tx:#241a3a;--mu:#675f80;--ln:#ddd5f0;--rd:#6d3fc4;--on:#fff;--gd:#e8b923;--ok:#1f7a45;--wn:#b3122b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:18px max(16px,calc((100vw - 640px)/2 + 14px)) 12px;background:var(--cd);border-bottom:1px solid var(--ln)}
+header h1{margin:0;font:700 30px/1.1 Palatino,"Palatino Linotype",Georgia,serif;color:var(--rd)}
+header p{margin:4px 0 0;color:var(--mu);font-size:14px}
+.st{height:12px;background:linear-gradient(45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%);background-size:12px 12px}
+main{max-width:640px;margin:0 auto;padding:12px 14px 100px}
+h2{font:700 21px/1.2 Palatino,"Palatino Linotype",Georgia,serif;margin:20px 0 4px}
+.c{background:var(--cd);border:1px solid var(--ln);border-radius:8px;padding:12px 14px;margin:10px 0}
+.c.done{border-color:var(--rd);box-shadow:inset 4px 0 0 var(--rd)}
+.c.al{border-color:var(--gd);box-shadow:inset 4px 0 0 var(--gd)}
+.c.dis{opacity:.55}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row .seg{flex:none}
+.seg{display:flex;gap:6px}.seg button{flex:1}
+.mu{color:var(--mu);font-size:14px}p.mu{margin:8px 0}
+.k{color:var(--rd);font-size:13px;font-weight:600}
+.n{font:600 19px/1.25 Palatino,"Palatino Linotype",Georgia,serif}
+label{display:block;margin:12px 0 4px;font-size:14px;color:var(--mu)}
+button{font:inherit;border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:8px;padding:9px 12px;cursor:pointer}
+button.on{background:var(--rd);color:var(--on);border-color:var(--rd)}
+button.p.on{background:var(--gd);color:#222;border-color:var(--gd)}
+button.x.on{background:none;color:var(--rd);border-color:var(--rd)}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rd);outline-offset:2px}
+input,select,textarea{font:inherit;width:100%;padding:9px;border:1px solid var(--ln);border-radius:8px;background:var(--cd);color:var(--tx)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--cd);border-top:1px solid var(--ln)}
+nav button{flex:1;border:0;border-radius:0;background:none;padding:10px 2px 12px;font-size:12px;line-height:1.3}
+nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0 3px 0 var(--rd)}
+.bar{display:grid;grid-template-columns:5fr 4fr 34px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
+.bt{height:8px;background:var(--ln);border-radius:4px}.bt i{display:block;height:100%;background:var(--rd);border-radius:4px}
+.dc{display:flex;align-items:flex-end;gap:2px;height:70px;margin-top:8px}.dc i{flex:1;background:var(--rd);min-height:2px}
+.up{color:var(--wn,var(--rd))}.dn{color:var(--ok)}
+#t{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:20px;display:none;max-width:90%;z-index:9;font-size:14px}
+</style>
+</head>
+<body>
+<header><h1 id="h1">Смакота</h1><p id="sub"></p></header>
+<div class="st"></div>
+<main id="app"><noscript>Смакота — безкоштовний сервіс української кухні: меню на день, облік калорій, розумний підбір страв. Увімкніть JavaScript. / Free Ukrainian cuisine menu planner. Please enable JavaScript.</noscript></main>
+<nav id="nav"></nav>
+<div id="t"></div>
+<script>
+const RAW={
+1:"Борщ з м’ясом/Beef borscht:260,Борщ пісний/Vegetarian borscht:140,Зелений борщ зі щавлем/Green sorrel borscht:180,Капусняк/Sauerkraut soup:230,Юшка з галушками/Soup with dumplings:210,Холодник/Cold beet soup:120,Куліш/Kulish millet stew:300,Уха рибна/Fish soup:150,Суп-лапша домашня/Homemade noodle soup:190,Гороховий суп/Pea soup:250,Розсольник/Rassolnik pickle soup:170",
+2:"Вареники з картоплею/Potato varenyky:380,Вареники з вишнями/Cherry varenyky:340,Вареники з сиром/Cheese varenyky:360,Голубці/Stuffed cabbage rolls:330,Налисники з м’ясом/Meat crepes:400,Деруни зі сметаною/Potato pancakes with sour cream:420,Картопля з грибами/Potatoes with mushrooms:280,Котлета по-київськи/Chicken Kyiv:450,Гречка з грибами/Buckwheat with mushrooms:290,Банош/Banosh:400,Тушкована капуста з ковбасою/Stewed cabbage with sausage:340,Зрази/Zrazy:430,Сирники зі сметаною/Syrnyky with sour cream:380,Запечена риба з овочами/Baked fish with vegetables:270,Курка по-селянськи/Country-style chicken:360,Фаршировані перці/Stuffed peppers:300,Холодець/Kholodets meat jelly:250,Пампушки з часником/Garlic pampushky:220",
+3:"Узвар/Uzvar dried-fruit compote:80,Компот із вишень/Cherry compote:90,Кисіль/Kysil:100,Ряжанка/Ryazhanka:85,Трав’яний чай із медом/Herbal tea with honey:40,Сирна запіканка/Cottage cheese bake:220,Шарлотка з яблуками/Apple charlotte:240,Пиріжок з маком/Poppy seed pie:280,Медівник/Honey cake:320,Кефір/Kefir:60"};
+const NEW=[[1,"Борщ/Borscht:220,Гречаний суп/Buckwheat soup:160,Вермішелевий суп/Vermicelli soup:150"],[2,"Геркулес з яблуком/Oatmeal with apple:250,Геркулес з бананом і яблуком/Oatmeal with banana and apple:320,Геркулес з бананом/Oatmeal with banana:290,Геркулес з яблуком і манго/Oatmeal with apple and mango:290,Геркулес з бананом і манго/Oatmeal with banana and mango:330,Геркулес з ківі/Oatmeal with kiwi:260,Вермішель/Vermicelli:220,Вермішель з яйцем/Vermicelli with egg:300,Омлет/Omelette:250,Деруни/Potato pancakes:380,Картопля відварна/Boiled potatoes:200,Картопля тушкована/Stewed potatoes:230,Картопля смажена/Fried potatoes:320,Картопля в мундирі/Jacket potatoes:190,Галушки/Halushky dumplings:300,Каша гречана/Buckwheat porridge:190,Рис відварний/Boiled rice:200,Вареники з капустою/Cabbage varenyky:330"]];
+const D=[];let q=1,nn=0;
+const ad=(c,s,id)=>{const[a,k]=s.split(':'),[n,e]=a.split('/');D.push({id,n,e,c:+c,k:+k})};
+for(const c in RAW)RAW[c].split(',').forEach(s=>ad(c,s,String(q++)));
+NEW.forEach(([c,t])=>t.split(',').forEach(s=>ad(c,s,'n'+(++nn))));
+
+const T={
+ttl:["Смакота — меню української кухні, калорії та розумний підбір страв","Smakota — Ukrainian cuisine menu, calories and smart dish picks"],
+dsc:["Безкоштовний сервіс української кухні: меню на день, розумний підбір страв за історією, облік калорій, звіти та прогноз за сезонами.","Free Ukrainian cuisine service: daily menu, smart dish picks based on your history, calorie tracking, smakotarts and seasonal forecast."],
+h1:["Смакота","Smakota"],sub:["Українська кухня: що з’їсти сьогодні","Ukrainian cuisine: what to eat today"],
+n1:["Меню","Menu"],n2:["Страви","Dishes"],n3:["Звіт","smakotarts"],n4:["Налаштування","Settings"],
+td:["Сьогодні","Today"],yd:["Вчора","Yesterday"],c1:["Перше","Starter"],c2:["Друге","Main"],c3:["Третє","Drink/dessert"],
+mode:["Режим","Mode"],ml:["Схуднення","Weight loss"],mn:["Звичайний","Balanced"],mg:["Набір маси","Mass gain"],
+mh:["Режими стануть доступні, коли в налаштуваннях буде вказано стать, зріст і вагу.","Modes unlock once gender, height and weight are set in Settings."],
+rec:["Рекомендація на день","Recommendation for the day"],kc:["ккал","kcal"],ate:["З’їв","Ate"],ate2:["✓ З’їв","✓ Ate"],
+rk:["Рекомендовано {0} ккал. ","Recommended {0} kcal. "],nm:["Добова норма {0} ккал. ","Daily target {0} kcal. "],eat:["З’їдено: {0} ккал.","Eaten: {0} kcal."],
+sm:["🧠 Розумний підбір","🧠 Smart pick"],ro:["🎲 Рулетка","🎲 Roulette"],
+more:["З’їв ще щось?","Ate something else?"],add:["Додати","Add"],eaten:["З’їдено цього дня","Eaten this day"],
+cf1:["Немає в списку? Додайте свою страву","Not on the list? Add your own dish"],cf0:["Додати свою страву","Add your own dish"],dnm:["Назва страви","Dish name"],
+cb1:["Додати і відмітити як з’їдене","Add and mark as eaten"],cb0:["Додати до списку","Add to list"],need:["Вкажіть назву та калорійність","Enter name and calories"],added:["Страву додано","Dish added"],
+all:["Усі","All"],lg:["⭐ рекомендувати частіше, 🚫 не рекомендувати зовсім.","⭐ recommend more often, 🚫 never recommend."],
+me:["Про мене","About me"],ge:["Стать","Gender"],g0:["Не вказано","Not set"],gm:["Чоловік","Male"],gf:["Жінка","Female"],he:["Зріст, см","Height, cm"],we:["Вага, кг","Weight, kg"],
+sv:["Зберегти","Save"],svd:["Збережено","Saved"],bad:["Вкажіть стать, зріст 100–250 см і вагу 30–300 кг","Enter gender, height 100–250 cm and weight 30–300 kg"],
+hn:["Норма калорій орієнтовна: формула Міффліна—Сан-Жеора, помірна активність, вік 30 років.","Calorie target is approximate: Mifflin–St Jeor, moderate activity, age 30."],
+wl:["⚖️ ІМТ {0}: не вистачає ≈ {1} кг до норми","⚖️ BMI {0}: about {1} kg below the healthy range"],
+wh:["⚖️ ІМТ {0}: можна скинути ≈ {1} кг до норми","⚖️ BMI {0}: about {1} kg above the healthy range"],
+wo:["⚖️ ІМТ {0}: маса в нормі","⚖️ BMI {0}: weight is in the healthy range"],
+la:["Мова","Language"],au:["Авто","Auto"],th:["Тема","Theme"],li:["Світла (калина)","Light (viburnum)"],t1:["Світла (волошка)","Light (cornflower)"],t2:["Світла (соняшник)","Light (sunflower)"],t3:["Світла (м’ята)","Light (mint)"],t4:["Світла (лаванда)","Light (lavender)"],da:["Темна (Dracula)","Dark (Dracula)"],
+dt:["Історія та дані","History and data"],dh:["Експорт зберігає історію, вагу, улюблені й небажані страви, власні страви та налаштування.","Export includes history, weight, favorite and disliked dishes, custom dishes and settings."],
+ex:["⬇️ Експорт","⬇️ Export"],im:["⬆️ Імпорт із тексту","⬆️ Import from text"],fi:["Або виберіть файл для імпорту","Or choose a file to import"],tx:["Текст даних","Data text"],
+ph:["Тут з’явиться JSON після експорту. Вставте сюди дані для імпорту.","JSON appears here after export. Paste data here to import."],
+xd:["Дані експортовано","Data exported"],id:["Дані імпортовано","Data imported"],ie:["Невірний формат даних","Invalid data format"],rs:["Очистити всі дані","Erase all data"],su:["Точно очистити? Натисніть ще раз","Sure? Tap again"],
+wr:["Кінець місяця: вкажіть поточну вагу","Month end: enter your current weight"],br:["Кінець місяця: збережіть резервну копію даних","Month end: back up your data"],bb:["OK, завантажити файл","OK, download file"],
+ib:["Розумні поради","Smart tips"],i0:["Відмічайте з’їдене, і рекомендації стануть точнішими.","Log what you eat and recommendations get more accurate."],
+i1:["За 7 днів у середньому {0} ккал на день ({1}% норми).","Last 7 days: {0} kcal/day on average ({1}% of target)."],i1b:["За 7 днів у середньому {0} ккал на день.","Last 7 days: {0} kcal/day on average."],
+i2:["Найчастіше повторювалось: {0} ({1} р.). Пропоную різноманітніше.","Most repeated: {0} ({1}x). I suggest more variety."],
+fv:["улюблене","favorite"],nv:["ніколи не їли","never eaten"],lo:["давно не було","not eaten lately"],
+rp:["Звіт за місяць","Monthly smakotart"],dl:["Днів із записами: {0}","Days logged: {0}"],tt:["Усього {0} ккал, у середньому {1} на день","Total {0} kcal, avg {1} per day"],
+tm:["Найчастіші страви місяця","Top dishes of the month"],ta:["Улюблені страви за весь час","All-time favorites"],no:["Ще немає даних","No data yet"],dk:["Калорії по днях","Calories by day"],
+wp:["Прогрес ваги","Weight progress"],wc:["Зміна з початку: {0} кг","Change since start: {0} kg"],
+fc:["Прогноз за сезоном (частка днів)","Seasonal forecast (share of days)"],fn:["Немає даних за цей сезон: прогноз з’явиться, коли накопичиться історія.","No data for this season yet: the forecast appears as history grows."],
+d1:["Це рідкі гарячі або холодні страви на основі бульйону (м’ясного, рибного, грибного, овочевого), води або кисломолочних продуктів. Їхнє головне завдання — підготувати шлунок до перетравлення важчої їжі та зігріти.","Liquid hot or cold dishes based on broth (meat, fish, mushroom or vegetable), water or fermented dairy. Their main job is to prepare the stomach for heavier food and to warm you up."],
+d2:["Це щільні, поживні страви, які забезпечують основну частину калорій, білків та вуглеводів. Зазвичай вони складаються з основного продукту та гарніру.","Dense, nourishing dishes that provide most of the calories, protein and carbohydrates. They usually consist of a main ingredient and a side dish."],
+ev:["з’їдено {0} р.","eaten {0}x"],d3:["Це напої та десерти.","Drinks and desserts."],
+eb:["✏️ Редагувати список","✏️ Edit list"],ed:["✓ Готово","✓ Done"],dq:["Видалити?","Delete?"],rsd:["↩ Відновити видалені ({0})","↩ Restore deleted ({0})"],cx:["Скасувати","Cancel"],
+s0:["Зима","Winter"],s1:["Весна","Spring"],s2:["Літо","Summer"],s3:["Осінь","Autumn"]};
+let L='uk';
+const t=(k,...a)=>{let s=T[k][L=='en'?1:0];a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
+
+/* Сховище: куки (кілька частин), запасний варіант — localStorage */
+const K='ukr_',def=()=>({p:{g:'',h:0,w:0},m:'',pri:[],dis:[],log:{},rec:{},cus:[],nid:1,wt:[],bk:'',t0:'',lang:'',th:'',hid:[],ov:{}});
+const gC=n=>{const m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?m[1]:null};
+const sC=(n,v)=>{document.cookie=n+'='+v+';max-age=31536000;path=/;SameSite=Lax'};
+function save(){
+  const e=encodeURIComponent(JSON.stringify(S)),n=Math.ceil(e.length/3000),o=+gC(K+'n')||0;
+  for(let i=0;i<n;i++)sC(K+i,e.slice(i*3000,(i+1)*3000));
+  for(let i=n;i<o;i++)document.cookie=K+i+'=;max-age=0;path=/';
+  sC(K+'n',n);
+  if(gC(K+'n')!=n){try{localStorage.setItem(K,e)}catch(x){}}
+}
+function load(){
+  try{const n=+gC(K+'n');let e='';
+    if(n){for(let i=0;i<n;i++)e+=gC(K+i)||''}else{e=localStorage.getItem(K)||''}
+    return JSON.parse(decodeURIComponent(e));
+  }catch(x){return null}
+}
+
+/* Допоміжне */
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const dd=o=>{const d=new Date();d.setDate(d.getDate()-o);return d};
+const dk=o=>fk(dd(o));
+const loc=()=>L=='en'?'en-GB':'uk-UA';
+let S=Object.assign(def(),load()||{}),tab='menu',day=0,flt=0,em=0,eid='',rmk=dk(0).slice(0,7);
+if(!S.t0){S.t0=dk(0);save()}
+const all=()=>D.filter(d=>!S.hid.includes(d.id)).map(d=>S.ov[d.id]?Object.assign({},d,S.ov[d.id],{e:''}):d).concat(S.cus.map(c=>({id:c.id,n:c.n,c:c.c,k:c.k,u:1})));
+const dm=id=>all().find(d=>d.id===id);
+const dn=d=>L=='en'&&d.e?d.e:d.n;
+const kc=l=>l.reduce((a,i)=>a+(dm(i)?dm(i).k:0),0);
+const tp=(cnt,n)=>Object.entries(cnt).filter(([i])=>dm(i)).sort((a,b)=>b[1]-a[1]).slice(0,n);
+const sea=m=>[0,0,1,1,1,2,2,2,3,3,3,0][m];
+const pOK=()=>S.p.g&&S.p.h>=100&&S.p.h<=250&&S.p.w>=30&&S.p.w<=300;
+const norm=()=>{if(!pOK())return 0;const{g,h,w}=S.p;return Math.round((10*w+6.25*h-150+(g=='m'?5:-161))*1.4*({lose:.8,gain:1.15}[S.m]||1))};
+function wstat(){
+  if(!pOK())return'';
+  const{h,w}=S.p,m=(h/100)*(h/100),lo=18.5*m,hi=24.9*m,b=(w/m).toFixed(1);
+  return w<lo?t('wl',b,(lo-w).toFixed(1)):w>hi?t('wh',b,(w-hi).toFixed(1)):t('wo',b);
+}
+function msg(x){const e=$('t');e.textContent=x;e.style.display='block';clearTimeout(msg.h);msg.h=setTimeout(()=>e.style.display='none',2800)}
+function setL(){
+  L=S.lang||(/^uk/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'uk')?'uk':'en');
+  document.documentElement.lang=L;document.title=t('ttl');
+  document.querySelector('meta[name=description]').content=t('dsc');
+  $('h1').textContent=t('h1');$('sub').textContent=t('sub');
+}
+const mq=matchMedia('(prefers-color-scheme:dark)');
+function setTh(){
+  document.documentElement.dataset.th=S.th||(mq.matches?'d':'l');
+  document.querySelector('meta[name=theme-color]').content=getComputedStyle(document.documentElement).getPropertyValue('--cd').trim();
+}
+mq.addEventListener&&mq.addEventListener('change',setTh);
+
+/* Нагадування наприкінці місяця: з’являються, поки не виконані */
+const eom=()=>{const d=new Date(),e=new Date(d.getFullYear(),d.getMonth()+1,0);return fk(d.getDate()==e.getDate()?d:new Date(d.getFullYear(),d.getMonth(),0))};
+const wDue=()=>pOK()&&S.t0<=eom()&&!S.wt.some(x=>x[0]>=eom());
+const bDue=()=>S.t0<=eom()&&S.bk<eom();
+const upW=w=>{S.wt=S.wt.filter(x=>x[0]!=dk(0));S.wt.push([dk(0),w])};
+
+/* Рекомендації: розумний підбір (історія 14 днів, схожі страви, новизна, сезон, калорії) і рулетка */
+function pick(c,ex,k,rnd){
+  let p=all().filter(d=>d.c==c&&!S.dis.includes(d.id));if(!p.length)p=all().filter(d=>d.c==c);
+  const w={},g={},ss={},gk=d=>d.n.split(' ')[0].slice(0,5),ks=sea(+k.slice(5,7)-1);let tk=0,nd=0,sn=0;
+  if(!rnd){
+    for(let o=1;o<=14;o++){
+      const y=dk(o);if(y>=k)continue;
+      const l=(S.log[y]||[]).filter(dm),f=Math.exp(-Math.round((new Date(k)-new Date(y))/864e5)/4);
+      l.forEach(i=>{w[i]=(w[i]||0)+f;g[gk(dm(i))]=(g[gk(dm(i))]||0)+f});
+      if(l.length&&o<=7){tk+=kc(l);nd++}
+    }
+    for(const d in S.log){
+      if(d>=k||sea(+d.slice(5,7)-1)!=ks)continue;
+      const l=S.log[d].filter(dm);if(l.length){sn++;new Set(l).forEach(i=>ss[i]=(ss[i]||0)+1)}
+    }
+  }
+  const av=p.reduce((a,d)=>a+d.k,0)/p.length,tg=norm(),r=nd&&tg?tk/nd/tg:1,mf=({lose:-3,gain:3}[S.m]||0)+(r<.85?1.5:r>1.1?-1.5:0);
+  const sc=d=>rnd?Math.random()*3+(S.pri.includes(d.id)?1.5:0)-(ex.includes(d.id)?5:0)
+    :Math.random()*1.2+(S.pri.includes(d.id)?3:0)-1.6*(w[d.id]||0)-.6*(g[gk(d)]||0)+(w[d.id]?0:1)+1.5*(ss[d.id]||0)/Math.max(sn,1)-(ex.includes(d.id)?5:0)+mf*(d.k-av)/av;
+  return p.map(d=>[sc(d),d]).sort((a,b)=>b[0]-a[0])[0][1].id;
+}
+function gen(k,rnd){
+  const pv=S.rec[k]||[];
+  S.rec[k]=[1,2,3].map(c=>pick(c,pv,k,rnd));
+  Object.keys(S.rec).forEach(x=>{if(x<dk(7))delete S.rec[x]});
+}
+function ins(){
+  const cnt={};let tk=0,nd=0;
+  for(let i=1;i<=7;i++){const l=(S.log[dk(i)]||[]).filter(dm);if(l.length){nd++;tk+=kc(l)}l.forEach(x=>cnt[x]=(cnt[x]||0)+1)}
+  if(!nd)return[t('i0')];
+  const n=norm(),a=Math.round(tk/nd),o=[n?t('i1',a,Math.round(a/n*100)):t('i1b',a)],[[id,c]=[]]=tp(cnt,1);
+  if(id&&c>2)o.push(t('i2',dn(dm(id)),c));
+  return o;
+}
+
+/* Екрани */
+const cform=lg=>`<div class="c"><b>${t(lg?'cf1':'cf0')}</b>
+<input id="cn" placeholder="${t('dnm')}" maxlength="60" style="margin:10px 0 8px">
+<div class="row"><select id="cc">${[1,2,3].map(c=>`<option value="${c}">${t('c'+c)}</option>`).join('')}</select><input id="ck" type="number" min="0" max="3000" placeholder="${t('kc')}"></div>
+<button data-a="cadd" data-v="${lg?1:0}" style="width:100%;margin-top:10px">${t(lg?'cb1':'cb0')}</button></div>`;
+const eform=d=>`<div class="c"><input id="en" value="${esc(dn(d))}" maxlength="60" style="margin-bottom:8px"><div class="row"><select id="ec">${[1,2,3].map(c=>`<option value="${c}"${d.c==c?' selected':''}>${t('c'+c)}</option>`).join('')}</select><input id="ek" type="number" min="0" max="3000" value="${d.k}"></div><div class="seg" style="margin-top:10px"><button class="on" data-a="esave" data-v="${d.id}">${t('sv')}</button><button data-a="ecan">${t('cx')}</button></div></div>`;
+const bar=(n,c,mx,lb)=>`<div class="bar"><div>${esc(n)}</div><div class="bt"><i style="width:${Math.round(c/mx*100)}%"></i></div><b>${lb||c}</b></div>`;
+
+function vMenu(){
+  const k=dk(day);if(!S.rec[k]||S.rec[k].some(i=>!dm(i))){gen(k);save()}
+  const lg=(S.log[k]||[]).filter(dm),ids=S.rec[k].filter(dm),n=norm(),seen=new Set(),ever=new Set(),k14=dk(day+14);
+  for(const d in S.log)if(d<k)S.log[d].forEach(x=>{ever.add(x);if(d>=k14)seen.add(x)});
+  return `${wDue()?`<div class="c al"><b>${t('wr')}</b><div class="row" style="margin-top:8px"><input id="wv" type="number" min="30" max="300" step="0.1" value="${S.p.w}"><button class="on" data-a="wsave">${t('sv')}</button></div></div>`:''}
+${bDue()?`<div class="c al"><b>${t('br')}</b><button class="on" data-a="bk" style="width:100%;margin-top:8px">${t('bb')}</button></div>`:''}
+<div class="seg">${[1,0].map(o=>`<button data-a="day" data-v="${o}" class="${day==o?'on':''}">${t(o?'yd':'td')}</button>`).join('')}</div>
+<p class="mu">${dd(day).toLocaleDateString(loc(),{weekday:'long',day:'numeric',month:'long'})}</p>
+<div class="c"><b>${t('mode')}</b><div class="seg" style="margin-top:8px">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
+<p class="mu">${pOK()?wstat():t('mh')}</p></div>
+<h2>${t('rec')}</h2>
+${ids.map(i=>{const d=dm(i),e=lg.includes(i),r=[S.pri.includes(i)?'⭐ '+t('fv'):'',ever.has(i)?(seen.has(i)?'':t('lo')):t('nv')].filter(Boolean).join(', ');return`<div class="c row ${e?'done':''}"><div><div class="k">${t('c'+d.c)}${r?' ('+r+')':''}</div><div class="n">${esc(dn(d))}</div><span class="mu">${d.k} ${t('kc')}</span></div><button data-a="rec" data-v="${i}" class="${e?'on':''}">${t(e?'ate2':'ate')}</button></div>`}).join('')}
+<p class="mu">${t('rk',kc(ids))}${n?t('nm',n):''}${t('eat',kc(lg))}</p>
+${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><button data-a="gen" data-v="r">${t('ro')}</button></div>`:''}
+<div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
+<div class="c"><b>${t('more')}</b><div class="row" style="margin-top:8px"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
+${lg.length?`<div class="c"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:8px"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
+${cform(1)}`;
+}
+
+function vDishes(){
+  const ct={};for(const d in S.log)S.log[d].forEach(i=>ct[i]=(ct[i]||0)+1);
+  const l=all().filter(d=>!flt||d.c==flt).sort((a,b)=>a.c-b.c||(ct[b.id]||0)-(ct[a.id]||0)||dn(a).localeCompare(dn(b)));
+  return `<div class="seg">${[0,1,2,3].map(v=>`<button data-a="flt" data-v="${v}" class="${flt==v?'on':''}">${v?t('c'+v):t('all')}</button>`).join('')}</div>
+<button data-a="em" class="${em?'on':''}" style="width:100%;margin-top:8px">${t(em?'ed':'eb')}</button>
+${em&&S.hid.length?`<button data-a="rsd" style="width:100%;margin-top:8px">${t('rsd',S.hid.length)}</button>`:''}
+${T['d'+flt]?`<div class="c"><p class="mu" style="margin:0">${t('d'+flt)}</p></div>`:''}<p class="mu">${t('lg')}</p>
+${l.map(d=>em&&eid==d.id?eform(d):`<div class="c row ${S.dis.includes(d.id)?'dis':''}"><div><b>${esc(dn(d))}</b><div class="mu">${t('c'+d.c)}, ${d.k} ${t('kc')}${ct[d.id]?', '+t('ev',ct[d.id]):''}</div></div><div class="seg">${em?`<button data-a="edit" data-v="${d.id}">✏️</button><button data-a="del" data-v="${d.id}">🗑</button>`:`<button class="p ${S.pri.includes(d.id)?'on':''}" data-a="pri" data-v="${d.id}">⭐</button><button class="x ${S.dis.includes(d.id)?'on':''}" data-a="dis" data-v="${d.id}">🚫</button>`}</div></div>`).join('')}
+${cform(0)}`;
+}
+
+function fcast(s){
+  const cnt={};let n=0;
+  for(const d in S.log){const l=S.log[d].filter(dm);if(!l.length||sea(+d.slice(5,7)-1)!=s)continue;n++;new Set(l).forEach(i=>cnt[i]=(cnt[i]||0)+1)}
+  return `<p><b>${t('s'+s)}</b></p>${n?tp(cnt,6).map(([i,c])=>bar(dn(dm(i)),c,n,Math.round(c/n*100)+'%')).join(''):`<p class="mu">${t('fn')}</p>`}`;
+}
+
+function vRep(){
+  const[Y,M]=rmk.split('-').map(Number),days=Object.keys(S.log).filter(d=>d.startsWith(rmk)&&S.log[d].some(dm)).sort(),cnt={},tot={},dim=new Date(Y,M,0).getDate();
+  days.forEach(d=>S.log[d].forEach(i=>cnt[i]=(cnt[i]||0)+1));
+  for(const d in S.log)S.log[d].forEach(i=>tot[i]=(tot[i]||0)+1);
+  const kt=days.reduce((a,d)=>a+kc(S.log[d]),0),dk2=Array.from({length:dim},(_,i)=>kc(S.log[rmk+'-'+String(i+1).padStart(2,'0')]||[])),mx=Math.max(...dk2,1);
+  const tm=tp(cnt,6),ta=tp(tot,6),W=S.wt.slice().sort((a,b)=>a[0]<b[0]?-1:1),cur=sea(new Date().getMonth());
+  const ws=W.map(x=>x[1]),lo=Math.min(...ws),r=(Math.max(...ws)-lo)||1;
+  return `<div class="row"><button data-a="mn" data-v="-1">‹</button><b>${new Date(Y,M-1,1).toLocaleDateString(loc(),{month:'long',year:'numeric'})}</b><button data-a="mn" data-v="1" ${rmk>=dk(0).slice(0,7)?'disabled':''}>›</button></div>
+<div class="c"><b>${t('rp')}</b><p class="mu">${t('dl',days.length)}. ${days.length?t('tt',kt,Math.round(kt/days.length)):t('no')}</p>
+<div class="dc" aria-label="${t('dk')}">${dk2.map((v,i)=>`<i style="height:${Math.round(v/mx*100)}%" title="${i+1}: ${v} ${t('kc')}"></i>`).join('')}</div></div>
+<div class="c"><b>${t('tm')}</b>${tm.length?tm.map(([i,c])=>bar(dn(dm(i)),c,tm[0][1])).join(''):`<p class="mu">${t('no')}</p>`}</div>
+<div class="c"><b>${t('ta')}</b>${ta.length?ta.map(([i,c])=>bar(dn(dm(i)),c,ta[0][1])).join(''):`<p class="mu">${t('no')}</p>`}</div>
+<div class="c"><b>${t('fc')}</b>${fcast(cur)}${fcast((cur+1)%4)}</div>
+<div class="c"><b>${t('wp')}</b>${W.length?`${W.length>1?`<svg viewBox="0 0 300 60" width="100%" height="60" role="img"><polyline fill="none" stroke="var(--rd)" stroke-width="2" points="${W.map((x,i)=>(i/(W.length-1)*296+2).toFixed(0)+','+(56-(x[1]-lo)/r*52).toFixed(0)).join(' ')}"/></svg>
+<p class="mu">${t('wc',(W[W.length-1][1]-W[0][1]).toFixed(1))}</p>`:''}${W.slice(-8).reverse().map((x,i,a)=>{const p=W[W.length-1-i-1],dl=p?x[1]-p[1]:0;return`<div class="row" style="margin-top:6px"><span>${new Date(x[0]).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'})}</span><span><b>${x[1]}</b> ${p?`<span class="${dl>0?'up':'dn'}">${dl>0?'+':''}${dl.toFixed(1)}</span>`:''}</span></div>`}).join('')}`:`<p class="mu">${t('no')}</p>`}</div>`;
+}
+
+function vSet(){
+  const p=S.p;
+  return `<div class="c"><b>${t('me')}</b>
+<label>${t('ge')}</label><select id="pg"><option value="">${t('g0')}</option><option value="m"${p.g=='m'?' selected':''}>${t('gm')}</option><option value="f"${p.g=='f'?' selected':''}>${t('gf')}</option></select>
+<label>${t('he')}</label><input id="ph" type="number" min="100" max="250" value="${p.h||''}">
+<label>${t('we')}</label><input id="pw" type="number" min="30" max="300" step="0.1" value="${p.w||''}">
+<button class="on" data-a="saveP" style="width:100%;margin-top:14px">${t('sv')}</button>
+<p class="mu">${wstat()}</p><p class="mu">${t('hn')}</p></div>
+<div class="c"><label style="margin-top:0">${t('la')}</label><select id="sl">${[['',t('au')],['uk','Українська'],['en','English']].map(([v,x])=>`<option value="${v}"${S.lang==v?' selected':''}>${x}</option>`).join('')}</select>
+<label>${t('th')}</label><select id="sth">${[['',t('au')],['l',t('li')],['cb',t('t1')],['sf',t('t2')],['mt',t('t3')],['lv',t('t4')],['d',t('da')]].map(([v,x])=>`<option value="${v}"${S.th==v?' selected':''}>${x}</option>`).join('')}</select></div>
+<div class="c"><b>${t('dt')}</b><p class="mu">${t('dh')}</p>
+<div class="seg"><button data-a="exp">${t('ex')}</button><button data-a="imp">${t('im')}</button></div>
+<label>${t('fi')}</label><input type="file" id="fi" accept=".json,application/json">
+<label>${t('tx')}</label><textarea id="io" rows="4" placeholder="${t('ph')}"></textarea></div>
+<div class="c"><button data-a="reset" style="width:100%">${t('rs')}</button></div>`;
+}
+
+function R(){
+  $('app').innerHTML={menu:vMenu,dishes:vDishes,rep:vRep,set:vSet}[tab]();
+  $('nav').innerHTML=[['menu','🍲','n1'],['dishes','📖','n2'],['rep','📊','n3'],['set','⚙️','n4']].map(([v,i,k])=>`<button data-a="tab" data-v="${v}" class="${tab==v?'on':''}">${i}<br>${t(k)}</button>`).join('');
+}
+function dl(){
+  S.bk=dk(0);save();
+  const j=JSON.stringify(S),io=$('io');if(io)io.value=j;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([j],{type:'application/json'}));
+  a.download='smakota-'+dk(0)+'.json';a.click();msg(t('xd'));
+}
+function doImp(){
+  try{
+    const o=JSON.parse($('io').value);
+    if(!o||!o.log||typeof o.log!='object')throw 0;
+    const lg=Object.assign(S.log,o.log),m={};
+    S.wt.concat(Array.isArray(o.wt)?o.wt:[]).forEach(x=>m[x[0]]=x[1]);
+    S=Object.assign(S,o);S.log=lg;S.wt=Object.entries(m);
+    ['pri','dis','cus','hid'].forEach(x=>{if(!Array.isArray(S[x]))S[x]=[]});
+    Object.keys(lg).forEach(x=>{if(!Array.isArray(lg[x]))delete lg[x]});
+    if(!S.rec||typeof S.rec!='object')S.rec={};
+    if(!S.ov||typeof S.ov!='object')S.ov={};
+    if(!S.t0)S.t0=dk(0);
+    save();setL();setTh();R();msg(t('id'));
+  }catch(x){msg(t('ie'))}
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
+  const a=b.dataset.a,v=b.dataset.v,k=dk(day);
+  const tg=(arr,x)=>{const i=arr.indexOf(x);i<0?arr.push(x):arr.splice(i,1)};
+  if(a=='tab'){tab=v;R();scrollTo(0,0);return}
+  if(a=='exp'){dl();return}
+  if(a=='imp'){doImp();return}
+  if(a=='bk'){dl()}
+  else if(a=='reset'){
+    if(b.dataset.s!='1'){b.dataset.s='1';b.textContent=t('su');return}
+    const keep={lang:S.lang,th:S.th};S=Object.assign(def(),keep,{t0:dk(0)});setL();setTh();
+  }
+  else if(a=='day')day=+v;
+  else if(a=='mn'){const d=new Date(+rmk.slice(0,4),+rmk.slice(5)-1+ +v,1);rmk=fk(d).slice(0,7)}
+  else if(a=='mode'){S.m=S.m==v?'':v;if(!(S.log[dk(0)]||[]).length)gen(dk(0))}
+  else if(a=='gen')gen(k,v=='r');
+  else if(a=='rec')tg(S.log[k]=S.log[k]||[],v);
+  else if(a=='rm'){const l=S.log[k]||[],i=l.indexOf(v);if(i>=0)l.splice(i,1)}
+  else if(a=='add'){const x=$('ex').value;if(!x)return;(S.log[k]=S.log[k]||[]).push(x)}
+  else if(a=='pri'||a=='dis'){const o=a=='pri'?'dis':'pri';S[o]=S[o].filter(x=>x!=v);tg(S[a],v)}
+  else if(a=='flt')flt=+v;
+  else if(a=='del'){
+    if(b.dataset.s!='1'){b.dataset.s='1';b.textContent=t('dq');return}
+    if(v[0]=='c')S.cus=S.cus.filter(c=>c.id!=v);else S.hid.push(v);
+    ['pri','dis'].forEach(x=>S[x]=S[x].filter(y=>y!=v));
+  }
+  else if(a=='em'){em=em?0:1;eid=''}
+  else if(a=='edit')eid=v;
+  else if(a=='ecan')eid='';
+  else if(a=='rsd')S.hid=[];
+  else if(a=='esave'){
+    const n=$('en').value.trim(),kk=$('ek').value;
+    if(!n||kk===''||+kk<0)return msg(t('need'));
+    const o={n,c:+$('ec').value,k:Math.round(+kk)};
+    if(v[0]=='c'){const c=S.cus.find(x=>x.id==v);if(c)Object.assign(c,o)}else S.ov[v]=o;
+    eid='';msg(t('svd'));
+  }
+  else if(a=='cadd'){
+    const n=$('cn').value.trim(),kk=$('ck').value;
+    if(!n||kk===''||+kk<0)return msg(t('need'));
+    const id='c'+S.nid++;
+    S.cus.push({id,n,c:+$('cc').value,k:Math.round(+kk)});
+    if(v=='1')(S.log[k]=S.log[k]||[]).push(id);
+    msg(t('added'));
+  }
+  else if(a=='wsave'){
+    const w=+$('wv').value;if(!(w>=30&&w<=300))return msg(t('bad'));
+    S.p.w=w;upW(w);msg(t('svd'));
+  }
+  else if(a=='saveP'){
+    S.p={g:$('pg').value,h:+$('ph').value,w:+$('pw').value};
+    if(!pOK()){S.m='';msg(t('bad'))}else{upW(S.p.w);msg(t('svd'))}
+  }
+  save();R();
+});
+document.addEventListener('change',e=>{
+  const i=e.target.id;
+  if(i=='sl'||i=='sth'){S[i=='sl'?'lang':'th']=e.target.value;save();setL();setTh();R();return}
+  if(i!='fi'||!e.target.files[0])return;
+  const r=new FileReader();r.onload=()=>{$('io').value=r.result;doImp()};r.readAsText(e.target.files[0]);
+});
+setL();setTh();R();
+</script>
+</body>
+</html>
