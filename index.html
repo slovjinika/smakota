@@ -10,6 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#b3122b">
 <link rel="canonical" href="https://slovjinika.github.io/smakota/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3122b'/%3E%3Cpath d='M8 8l16 16M24 8L8 24' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Смакота — меню української кухні">
 <meta property="og:description" content="Що з’їсти сьогодні: розумний підбір страв, калорії, звіти та прогноз за сезонами.">
@@ -58,7 +59,8 @@ nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0
 .bar{display:grid;grid-template-columns:5fr 4fr 34px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
 .bt{height:8px;background:var(--ln);border-radius:4px}.bt i{display:block;height:100%;background:var(--rd);border-radius:4px}
 .dc{display:flex;align-items:flex-end;gap:2px;height:70px;margin-top:8px}.dc i{flex:1;background:var(--rd);min-height:2px}
-.up{color:var(--wn,var(--rd))}.dn{color:var(--ok)}
+.up{color:var(--wn,var(--rd))}
+a{color:var(--rd)}.dn{color:var(--ok)}
 #t{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:20px;display:none;max-width:90%;z-index:9;font-size:14px}
 </style>
 </head>
@@ -81,9 +83,9 @@ NEW.forEach(([c,t])=>t.split(',').forEach(s=>ad(c,s,'n'+(++nn))));
 
 const T={
 ttl:["Смакота — меню української кухні, калорії та розумний підбір страв","Smakota — Ukrainian cuisine menu, calories and smart dish picks"],
-dsc:["Безкоштовний сервіс української кухні: меню на день, розумний підбір страв за історією, облік калорій, звіти та прогноз за сезонами.","Free Ukrainian cuisine service: daily menu, smart dish picks based on your history, calorie tracking, smakotarts and seasonal forecast."],
+dsc:["Безкоштовний сервіс української кухні: меню на день, розумний підбір страв за історією, облік калорій, звіти та прогноз за сезонами.","Free Ukrainian cuisine service: daily menu, smart dish picks based on your history, calorie tracking, reports and seasonal forecast."],
 h1:["Смакота","Smakota"],sub:["Українська кухня: що з’їсти сьогодні","Ukrainian cuisine: what to eat today"],
-n1:["Меню","Menu"],n2:["Страви","Dishes"],n3:["Звіт","smakotarts"],n4:["Налаштування","Settings"],
+n1:["Меню","Menu"],n2:["Страви","Dishes"],n3:["Звіт","Reports"],n4:["Налаштування","Settings"],
 td:["Сьогодні","Today"],yd:["Вчора","Yesterday"],c1:["Перше","Starter"],c2:["Друге","Main"],c3:["Третє","Drink/dessert"],
 mode:["Режим","Mode"],ml:["Схуднення","Weight loss"],mn:["Звичайний","Balanced"],mg:["Набір маси","Mass gain"],
 mh:["Режими стануть доступні, коли в налаштуваннях буде вказано стать, зріст і вагу.","Modes unlock once gender, height and weight are set in Settings."],
@@ -110,13 +112,19 @@ ib:["Розумні поради","Smart tips"],i0:["Відмічайте з’�
 i1:["За 7 днів у середньому {0} ккал на день ({1}% норми).","Last 7 days: {0} kcal/day on average ({1}% of target)."],i1b:["За 7 днів у середньому {0} ккал на день.","Last 7 days: {0} kcal/day on average."],
 i2:["Найчастіше повторювалось: {0} ({1} р.). Пропоную різноманітніше.","Most repeated: {0} ({1}x). I suggest more variety."],
 fv:["улюблене","favorite"],nv:["ніколи не їли","never eaten"],lo:["давно не було","not eaten lately"],
-rp:["Звіт за місяць","Monthly smakotart"],dl:["Днів із записами: {0}","Days logged: {0}"],tt:["Усього {0} ккал, у середньому {1} на день","Total {0} kcal, avg {1} per day"],
+rp:["Звіт за місяць","Monthly report"],dl:["Днів із записами: {0}","Days logged: {0}"],tt:["Усього {0} ккал, у середньому {1} на день","Total {0} kcal, avg {1} per day"],
 tm:["Найчастіші страви місяця","Top dishes of the month"],ta:["Улюблені страви за весь час","All-time favorites"],no:["Ще немає даних","No data yet"],dk:["Калорії по днях","Calories by day"],
 wp:["Прогрес ваги","Weight progress"],wc:["Зміна з початку: {0} кг","Change since start: {0} kg"],
 fc:["Прогноз за сезоном (частка днів)","Seasonal forecast (share of days)"],fn:["Немає даних за цей сезон: прогноз з’явиться, коли накопичиться історія.","No data for this season yet: the forecast appears as history grows."],
 d1:["Це рідкі гарячі або холодні страви на основі бульйону (м’ясного, рибного, грибного, овочевого), води або кисломолочних продуктів. Їхнє головне завдання — підготувати шлунок до перетравлення важчої їжі та зігріти.","Liquid hot or cold dishes based on broth (meat, fish, mushroom or vegetable), water or fermented dairy. Their main job is to prepare the stomach for heavier food and to warm you up."],
 d2:["Це щільні, поживні страви, які забезпечують основну частину калорій, білків та вуглеводів. Зазвичай вони складаються з основного продукту та гарніру.","Dense, nourishing dishes that provide most of the calories, protein and carbohydrates. They usually consist of a main ingredient and a side dish."],
-ev:["з’їдено {0} р.","eaten {0}x"],d3:["Це напої та десерти.","Drinks and desserts."],
+ev:["з’їдено {0} р.","eaten {0}x"],
+ab:["Про сервіс","About"],
+ds:["Відмова від відповідальності: рекомендації страв, калорійність, норма калорій та оцінка маси тіла мають лише інформаційний характер, є орієнтовними й не замінюють консультацію лікаря чи дієтолога. Автор не відповідає за наслідки використання цих рекомендацій. Сервіс надається «як є», без жодних гарантій. Користуйтеся на власний розсуд і відповідальність.","Disclaimer: dish recommendations, calorie values, the calorie target and the body-weight estimate are for information only, are approximate and do not replace advice from a doctor or dietitian. The author is not liable for any consequences of using these recommendations. The service is provided “as is”, without warranty of any kind. Use at your own risk."],
+dsh:["Рекомендації орієнтовні й не є медичною порадою.","Recommendations are approximate and not medical advice."],
+lc:["Ліцензія MIT, © 2026 slovjinika.","Released under the MIT License, © 2026 slovjinika."],
+gh:["Репозиторій на GitHub: slovjinika/smakota","Repository on GitHub: slovjinika/smakota"],
+d3:["Це напої та десерти.","Drinks and desserts."],
 eb:["✏️ Редагувати список","✏️ Edit list"],ed:["✓ Готово","✓ Done"],dq:["Видалити?","Delete?"],rsd:["↩ Відновити видалені ({0})","↩ Restore deleted ({0})"],cx:["Скасувати","Cancel"],
 s0:["Зима","Winter"],s1:["Весна","Spring"],s2:["Літо","Summer"],s3:["Осінь","Autumn"]};
 let L='uk';
@@ -242,7 +250,7 @@ ${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><b
 <div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
 <div class="c"><b>${t('more')}</b><div class="row" style="margin-top:8px"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
 ${lg.length?`<div class="c"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:8px"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
-${cform(1)}`;
+${cform(1)}<p class="mu">${t('dsh')}</p>`;
 }
 
 function vDishes(){
@@ -293,7 +301,8 @@ function vSet(){
 <div class="seg"><button data-a="exp">${t('ex')}</button><button data-a="imp">${t('im')}</button></div>
 <label>${t('fi')}</label><input type="file" id="fi" accept=".json,application/json">
 <label>${t('tx')}</label><textarea id="io" rows="4" placeholder="${t('ph')}"></textarea></div>
-<div class="c"><button data-a="reset" style="width:100%">${t('rs')}</button></div>`;
+<div class="c"><button data-a="reset" style="width:100%">${t('rs')}</button></div>
+<div class="c"><b>${t('ab')}</b><p class="mu">${t('ds')}</p><p class="mu">${t('lc')} <a href="https://github.com/slovjinika/smakota/blob/HEAD/LICENSE" target="_blank" rel="noopener">LICENSE</a></p><p class="mu"><a href="https://github.com/slovjinika/smakota" target="_blank" rel="noopener">${t('gh')}</a></p></div>`;
 }
 
 function R(){
