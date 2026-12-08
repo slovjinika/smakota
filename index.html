@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#b3122b">
 <link rel="canonical" href="https://slovjinika.github.io/smakota/">
-  
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3122b'/%3E%3Cpath d='M8 8l16 16M24 8L8 24' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Смакота — меню української кухні">
 <meta property="og:description" content="Що з’їсти сьогодні: розумний підбір страв, калорії, звіти та прогноз за сезонами.">
@@ -130,22 +130,24 @@ s0:["Зима","Winter"],s1:["Весна","Spring"],s2:["Літо","Summer"],s3:
 let L='uk';
 const t=(k,...a)=>{let s=T[k][L=='en'?1:0];a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
 
-/* Сховище: куки (кілька частин), запасний варіант — localStorage */
+/* Сховище: localStorage (основне), запасний варіант: куки в кількох частинах; старі куки переносяться автоматично */
 const K='ukr_',def=()=>({p:{g:'',h:0,w:0},m:'',pri:[],dis:[],log:{},rec:{},cus:[],nid:1,wt:[],bk:'',t0:'',lang:'',th:'',hid:[],ov:{}});
 const gC=n=>{const m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)'));return m?m[1]:null};
 const sC=(n,v)=>{document.cookie=n+'='+v+';max-age=31536000;path=/;SameSite=Lax'};
+const parse=v=>{try{return JSON.parse(v)}catch(x){return JSON.parse(decodeURIComponent(v))}};
+const clrC=()=>{const o=+gC(K+'n')||0;for(let i=0;i<o;i++)document.cookie=K+i+'=;max-age=0;path=/';if(o)document.cookie=K+'n=;max-age=0;path=/'};
 function save(){
-  const e=encodeURIComponent(JSON.stringify(S)),n=Math.ceil(e.length/3000),o=+gC(K+'n')||0;
+  const j=JSON.stringify(S);
+  try{localStorage.setItem(K,j);if(localStorage.getItem(K)===j){clrC();return}}catch(x){}
+  const e=encodeURIComponent(j),n=Math.ceil(e.length/3000),o=+gC(K+'n')||0;
   for(let i=0;i<n;i++)sC(K+i,e.slice(i*3000,(i+1)*3000));
   for(let i=n;i<o;i++)document.cookie=K+i+'=;max-age=0;path=/';
   sC(K+'n',n);
-  if(gC(K+'n')!=n){try{localStorage.setItem(K,e)}catch(x){}}
 }
 function load(){
-  try{const n=+gC(K+'n');let e='';
-    if(n){for(let i=0;i<n;i++)e+=gC(K+i)||''}else{e=localStorage.getItem(K)||''}
-    return JSON.parse(decodeURIComponent(e));
-  }catch(x){return null}
+  try{const v=localStorage.getItem(K);if(v)return parse(v)}catch(x){}
+  try{const n=+gC(K+'n');if(n){let e='';for(let i=0;i<n;i++)e+=gC(K+i)||'';return parse(e)}}catch(x){}
+  return null;
 }
 
 /* Допоміжне */
@@ -392,7 +394,7 @@ document.addEventListener('change',e=>{
   if(i!='fi'||!e.target.files[0])return;
   const r=new FileReader();r.onload=()=>{$('io').value=r.result;doImp()};r.readAsText(e.target.files[0]);
 });
-setL();setTh();R();
+setL();setTh();save();R();
 </script>
 </body>
 </html>
