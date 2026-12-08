@@ -78,7 +78,3 @@ Built-in dishes are defined near the top of the script in the `RAW` and `NEW` co
 - Calorie values are approximate per-portion estimates.
 - The diary accepts entries only for today and yesterday. Older history can be added through import.
 - Recommendations are suggestions only. If you have a medical condition or special dietary needs, consult a specialist.
-
-## License
-
-Add the license of your choice (for example, MIT).
