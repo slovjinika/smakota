@@ -79,3 +79,11 @@ Built-in dishes are defined near the top of the script in the `RAW` and `NEW` co
 - Calorie values are approximate per-portion estimates.
 - The diary accepts entries only for today and yesterday. Older history can be added through import.
 - **🚨 Recommendations are suggestions only.** If you have a medical condition or special dietary needs, consult a specialist.
+
+## Disclaimer
+
+Dish recommendations, calorie values, the daily calorie target and the body-weight (BMI) estimate are for information only. They are approximate and do not replace advice from a doctor or dietitian. The author is not liable for any consequences of using these recommendations. The software is provided "as is", without warranty of any kind. Use it at your own risk. The same notice is shown in the app under Settings → About.
+
+## License
+
+Released under the [MIT License](LICENSE). 
