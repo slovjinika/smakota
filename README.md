@@ -16,7 +16,7 @@ It is one self-contained `index.html`, ready to host on **GitHub Pages**.
 - **Seasonal forecast:** what you are likely to eat this season and the next, based on what you ate in the same season before.
 - **Month-end reminders:** on the last day of each month, cards on the home screen ask you to enter your current weight and to download a backup. They stay until you do it. The weight is saved to your profile and to the progress statistics.
 - **Languages:** Ukrainian and English. Detected automatically from the browser and can be changed in Settings.
-- **Themes:** light or dark is detected automatically from the system. The dark theme uses the [Dracula](https://draculatheme.com) palette. In Settings you can also pick one of five light themes: Viburnum (default), Cornflower, Sunflower, Mint and Lavender.
+- **Themes:** light or dark is detected automatically from the system. The dark theme uses the [Dracula](https://github.com/dracula/dracula-theme) palette. In Settings you can also pick one of five light themes: Viburnum (default), Cornflower, Sunflower, Mint and Lavender.
 - **Import / export:** one JSON file with everything (history, weight, preferences, custom dishes, settings).
 
 ## Quick start
