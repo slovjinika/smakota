@@ -44,10 +44,10 @@ The daily target is approximate. It uses the Mifflin–St Jeor formula with a mo
 
 ## Data and privacy
 
-- All data is stored **in cookies** in your own browser (up to one year, refreshed on every save). Large data is split across several cookies named `ukr_0`, `ukr_1`, and so on, with `ukr_n` holding the count.
-- If cookies are unavailable (for example, when a page is opened from a `file://` path), the app falls back to `localStorage`.
-- Nothing is sent to any server.
-- Cookies are shared by every page on the same domain, so keep a backup. The app reminds you at the end of each month.
+- All data is stored in your browser's **`localStorage`** (about 5 MB, enough for years of history). It is never sent with requests and never leaves your device.
+- If `localStorage` is unavailable or full, the app falls back to **cookies** (split into `ukr_0`, `ukr_1`, and so on, with `ukr_n` holding the count).
+- Earlier versions kept data in cookies. It is migrated to `localStorage` automatically on the first visit and the cookies are removed.
+- Storage is shared by every page on the same origin (`slovjinika.github.io`), and all keys are prefixed with `ukr_`. Clearing site data erases it, so keep a backup. The app reminds you at the end of each month.
 
 - **⚠️ Maximum local privacy:** The file makes no network requests on its own, though `<head>` includes SEO metadata pointing to the hosted URL (`canonical`, `og:url`, and `schema.org` JSON-LD). For strict offline isolation, download `index.html`, remove those metadata tags, and open the file locally via `file://`.
 
