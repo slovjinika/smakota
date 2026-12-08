@@ -2,8 +2,6 @@
 
 **Smakota** (Ukrainian: *Смакота*, "deliciousness") is a free, single-file web app for Ukrainian cuisine. It recommends what to eat each day, tracks what you actually ate, counts calories and shows reports, favorites and seasonal forecasts. Everything runs in your browser.
 
-It is one self-contained `index.html`, ready to host on **GitHub Pages**.
-
 ## Features
 
 - **Daily recommendation:** one starter, one main course and one drink or dessert, with a short note on why each was picked (favorite, never eaten, not eaten lately).
@@ -80,4 +78,4 @@ Built-in dishes are defined near the top of the script in the `RAW` and `NEW` co
 
 - Calorie values are approximate per-portion estimates.
 - The diary accepts entries only for today and yesterday. Older history can be added through import.
-- Recommendations are suggestions only. If you have a medical condition or special dietary needs, consult a specialist.
+- **Recommendations are suggestions only.** If you have a medical condition or special dietary needs, consult a specialist.
