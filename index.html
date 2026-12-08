@@ -10,7 +10,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#b3122b">
 <link rel="canonical" href="https://slovjinika.github.io/smakota/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b3122b'/%3E%3Cpath d='M8 8l16 16M24 8L8 24' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b3122b'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Смакота — меню української кухні">
 <meta property="og:description" content="Що з’їсти сьогодні: розумний підбір страв, калорії, звіти та прогноз за сезонами.">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Смакота","description":"Меню української кухні, облік калорій і розумний підбір страв","applicationCategory":"HealthApplication","inLanguage":["uk","en"],"operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"UAH"},"url":"https://slovjinika.github.io/smakota/"}</script>
 <style>
-:root{--w:980px;--yl:#a16207;--bg:#f3f4f1;--cd:#fff;--tx:#1c1b1f;--mu:#68686f;--ln:#d9dad4;--rd:#b3122b;--on:#fff;--gd:#e8b923;--ok:#1f7a45}
+:root{--s:1;--w:61.25rem;--yl:#a16207;--bg:#f3f4f1;--cd:#fff;--tx:#1c1b1f;--mu:#68686f;--ln:#d9dad4;--rd:#b3122b;--on:#fff;--gd:#e8b923;--ok:#1f7a45}
 :root[data-th=d]{--yl:#f1fa8c;--bg:#282a36;--cd:#343746;--tx:#f8f8f2;--mu:#a9b0d0;--ln:#44475a;--rd:#ff79c6;--on:#282a36;--gd:#f1fa8c;--ok:#50fa7b}
 /* додаткові світлі теми */
 :root[data-th=cb]{--bg:#eef3fb;--cd:#fff;--tx:#14213d;--mu:#5a6783;--ln:#d3dcee;--rd:#1f5fbf;--on:#fff;--gd:#f2c230;--ok:#1f7a45;--wn:#b3122b}
@@ -31,47 +31,64 @@
 :root[data-th=deu]{--bg:#f6f5f2;--cd:#fff;--tx:#1b1b1f;--mu:#5c5c66;--ln:#dcdad4;--rd:#3a4bb3;--on:#fff;--gd:#e69f00;--ok:#3a4bb3;--wn:#b35900;--yl:#7a5c00}
 :root[data-th=tri]{--bg:#f6f4f4;--cd:#fff;--tx:#1d1a1b;--mu:#625a5d;--ln:#e0d8da;--rd:#b8174a;--on:#fff;--gd:#f28b82;--ok:#007a80;--wn:#b8174a;--yl:#8a4b00}
 :root[data-th=mon]{--bg:#f2f2f2;--cd:#fff;--tx:#111;--mu:#555;--ln:#bdbdbd;--rd:#1a1a1a;--on:#fff;--gd:#8c8c8c;--ok:#333;--wn:#000;--yl:#333}
+html{font-size:calc(100%*var(--s))}
 *{box-sizing:border-box}
-body{display:flex;flex-direction:column;min-height:100vh;margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{padding:18px max(16px,calc((100vw - var(--w))/2 + 14px)) 12px;background:var(--cd);border-bottom:1px solid var(--ln)}
-header h1{margin:0;font:700 30px/1.1 Palatino,"Palatino Linotype",Georgia,serif;color:var(--rd)}
-header p{margin:4px 0 0;color:var(--mu);font-size:14px}
-.st{height:12px;background:linear-gradient(45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%);background-size:12px 12px}
-main{width:100%;max-width:var(--w);margin:0 auto;padding:12px 14px 100px}
-h2{font:700 21px/1.2 Palatino,"Palatino Linotype",Georgia,serif;margin:20px 0 4px}
-.c{background:var(--cd);border:1px solid var(--ln);border-radius:8px;padding:12px 14px;margin:10px 0}
-.c.done{border-color:var(--rd);box-shadow:inset 4px 0 0 var(--rd)}
-.c.al{border-color:var(--gd);box-shadow:inset 4px 0 0 var(--gd)}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;margin:0;background:var(--bg);color:var(--tx);font:1rem/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:1.125rem max(.875rem,calc((100% - var(--w))/2 + .875rem)) .75rem;background:var(--cd);border-bottom:1px solid var(--ln)}
+header h1{margin:0;font:700 1.875rem/1.1 Palatino,"Palatino Linotype",Georgia,serif;color:var(--rd)}
+header p{margin:.25rem 0 0;color:var(--mu);font-size:.875rem}
+.st{height:.75rem;background:linear-gradient(45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%),linear-gradient(-45deg,transparent 42%,var(--rd) 42% 58%,transparent 58%);background-size:.75rem .75rem}
+main{width:100%;max-width:var(--w);margin:0 auto;padding:.75rem .875rem 6.25rem}
+h2{font:700 1.3125rem/1.2 Palatino,"Palatino Linotype",Georgia,serif;margin:1.25rem 0 .25rem}
+.c{background:var(--cd);border:1px solid var(--ln);border-radius:.5rem;padding:.75rem .875rem;margin:.625rem 0}
+.c.done{border-color:var(--rd);box-shadow:inset .25rem 0 0 var(--rd)}
+.c.al{border-color:var(--gd);box-shadow:inset .25rem 0 0 var(--gd)}
 .c.dis{opacity:.55}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:.625rem}
 .row .seg{flex:none}
-.seg{display:flex;gap:6px}.seg button{flex:1}
-.mu{color:var(--mu);font-size:14px}p.mu{margin:8px 0}
-.k{color:var(--rd);font-size:13px;font-weight:600}
-.n{font:600 19px/1.25 Palatino,"Palatino Linotype",Georgia,serif}
-label{display:block;margin:12px 0 4px;font-size:14px;color:var(--mu)}
-button{font:inherit;border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:8px;padding:9px 12px;cursor:pointer}
+.seg{display:flex;gap:.375rem}.seg button{flex:1}
+.mu{color:var(--mu);font-size:.875rem}p.mu{margin:.5rem 0}
+.k{color:var(--rd);font-size:.8125rem;font-weight:600}
+.n{font:600 1.1875rem/1.25 Palatino,"Palatino Linotype",Georgia,serif}
+label{display:block;margin:.75rem 0 .25rem;font-size:.875rem;color:var(--mu)}
+button{font:inherit;border:1px solid var(--ln);background:var(--cd);color:var(--tx);border-radius:.5rem;padding:.5625rem .75rem;cursor:pointer}
 button.on{background:var(--rd);color:var(--on);border-color:var(--rd)}
 button.p.on{background:var(--gd);color:#222;border-color:var(--gd)}
 button.x.on{background:none;color:var(--rd);border-color:var(--rd)}
 button:disabled{opacity:.45;cursor:not-allowed}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rd);outline-offset:2px}
-input,select,textarea{font:inherit;width:100%;padding:9px;border:1px solid var(--ln);border-radius:8px;background:var(--cd);color:var(--tx)}
+input,select,textarea{font:inherit;width:100%;padding:.5625rem;border:1px solid var(--ln);border-radius:.5rem;background:var(--cd);color:var(--tx)}
 nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--cd);border-top:1px solid var(--ln)}
-nav button{flex:1;border:0;border-radius:0;background:none;padding:10px 2px 12px;font-size:12px;line-height:1.3}
-nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0 3px 0 var(--rd)}
-.bar{display:grid;grid-template-columns:5fr 4fr 34px;gap:8px;align-items:center;margin:6px 0;font-size:14px}
-.bt{height:8px;background:var(--ln);border-radius:4px}.bt i{display:block;height:100%;background:var(--rd);border-radius:4px}
-.dc{display:flex;align-items:flex-end;gap:2px;height:70px;margin-top:8px}.dc i{flex:1;background:var(--rd);min-height:2px}
+nav button{flex:1;border:0;border-radius:0;background:none;padding:.625rem .125rem .75rem;font-size:.75rem;line-height:1.3}
+nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0 .1875rem 0 var(--rd)}
+.bar{display:grid;grid-template-columns:5fr 4fr 2.125rem;gap:.5rem;align-items:center;margin:.375rem 0;font-size:.875rem}
+.bt{height:.5rem;background:var(--ln);border-radius:.25rem}.bt i{display:block;height:100%;background:var(--rd);border-radius:.25rem}
+.dc{display:flex;align-items:flex-end;gap:2px;height:4.375rem;margin-top:.5rem}.dc i{flex:1;background:var(--rd);min-height:2px}
+.wg{display:block;width:100%;height:3.75rem}
 .up{color:var(--wn,var(--rd))}
 a{color:var(--rd)}.dn{color:var(--ok)}
 header{order:0}.st{order:1}main{order:3}
-#app{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:14px;align-items:start}
-#app>*{grid-column:1/-1}#app>.c{grid-column:auto}#app>.fw,#app>.al{grid-column:1/-1}
+#app{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}
+.grp{--cols:1;display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));column-gap:.875rem;align-items:start}
 .y{color:var(--yl);font-weight:600}.g{color:var(--mu);font-weight:400}
 nav .e{display:block}
-@media(min-width:760px){body{font-size:17px}header h1{font-size:36px}nav{position:sticky;top:0;bottom:auto;order:2;border-top:0;border-bottom:1px solid var(--ln);justify-content:center;z-index:5}nav button{flex:none;padding:13px 28px;font-size:15px}nav .e{display:inline;margin-right:8px}nav button.on{box-shadow:inset 0 -3px 0 var(--rd)}main{padding-bottom:40px}#t{bottom:24px}}
-#t{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:20px;display:none;max-width:90%;z-index:9;font-size:14px}
+#t{position:fixed;left:50%;bottom:4.875rem;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:.625rem 1rem;border-radius:1.25rem;display:none;max-width:90%;z-index:9;font-size:.875rem}
+@media(min-width:760px){body{font-size:1.0625rem}header h1{font-size:2.25rem}nav{position:sticky;top:0;bottom:auto;order:2;border-top:0;border-bottom:1px solid var(--ln);justify-content:center;z-index:5}nav button{flex:none;padding:.8125rem 1.75rem;font-size:.9375rem}nav .e{display:inline;margin-right:.5rem}nav button.on{box-shadow:inset 0 -.1875rem 0 var(--rd)}main{padding-bottom:2.5rem}#t{bottom:1.5rem}}
+/* Сітка карток: 1 колонка на телефоні, 2 на планшеті (портрет), 3 від 960px; трійка рекомендацій завжди в один ряд від 640px */
+@media(min-width:640px){.grp{--cols:2}.grp.t3{--cols:3}}
+@media(min-width:640px) and (max-width:959px){
+.grp.of>:last-child:nth-child(odd){grid-column:1/-1}
+.grp.l{align-items:stretch}
+.grp.m{display:block;column-count:2;column-gap:.875rem;padding-top:.625rem}
+.grp.m>.c{break-inside:avoid;margin:0 0 .625rem}
+.t3>.c.row{flex-direction:column;align-items:stretch;justify-content:flex-start}
+.t3>.c.row>div{min-width:0}
+}
+@media(min-width:960px){.grp{--cols:3}}
+/* Великі екрани у вертикальній орієнтації (монітор у портреті): весь інтерфейс масштабується */
+@media(orientation:portrait) and (min-width:1060px){:root{--s:1.15}}
+@media(orientation:portrait) and (min-width:1400px){:root{--s:1.4}}
+@media(orientation:portrait) and (min-width:1900px){:root{--s:1.8}}
 </style>
 </head>
 <body>
@@ -137,8 +154,11 @@ gh:["Репозиторій на GitHub: slovjinika/smakota","Repository on GitH
 d3:["Це напої та десерти.","Drinks and desserts.","Boissons et desserts.","Gėrimai ir desertai.","Dranken en desserts.","Drycker och desserter.","Getränke und Desserts.","Joogid ja magustoidud.","Dzērieni un deserti.","Bevande e dolci."],
 eb:["✏️ Редагувати список","✏️ Edit list","✏️ Modifier la liste","✏️ Redaguoti sąrašą","✏️ Lijst bewerken","✏️ Redigera listan","✏️ Liste bearbeiten","✏️ Muuda nimekirja","✏️ Rediģēt sarakstu","✏️ Modifica elenco"],ed:["✓ Готово","✓ Done","✓ Terminé","✓ Baigta","✓ Klaar","✓ Klart","✓ Fertig","✓ Valmis","✓ Gatavs","✓ Fatto"],dq:["Видалити?","Delete?","Supprimer ?","Ištrinti?","Verwijderen?","Ta bort?","Löschen?","Kustutada?","Dzēst?","Eliminare?"],rsd:["↩ Відновити видалені ({0})","↩ Restore deleted ({0})","↩ Restaurer les supprimés ({0})","↩ Atkurti ištrintus ({0})","↩ Verwijderde herstellen ({0})","↩ Återställ borttagna ({0})","↩ Gelöschte wiederherstellen ({0})","↩ Taasta kustutatud ({0})","↩ Atjaunot dzēstos ({0})","↩ Ripristina eliminati ({0})"],cx:["Скасувати","Cancel","Annuler","Atšaukti","Annuleren","Avbryt","Abbrechen","Tühista","Atcelt","Annulla"],
 v1:["Протанопія","Protanopia","Protanopie","Protanopija","Protanopie","Protanopi","Protanopie","Protanoopia","Protanopija","Protanopia"],v2:["Дейтеранопія","Deuteranopia","Deutéranopie","Deuteranopija","Deuteranopie","Deuteranopi","Deuteranopie","Deuteranoopia","Deuteranopija","Deuteranopia"],v3:["Тританопія","Tritanopia","Tritanopie","Tritanopija","Tritanopie","Tritanopi","Tritanopie","Tritanoopia","Tritanopija","Tritanopia"],v4:["Монохромна","Monochrome","Monochrome","Monochromė","Monochroom","Monokrom","Monochrom","Monokroom","Monohroma","Monocromatico"],s0:["Зима","Winter","Hiver","Žiema","Winter","Vinter","Winter","Talv","Ziema","Inverno"],s1:["Весна","Spring","Printemps","Pavasaris","Lente","Vår","Frühling","Kevad","Pavasaris","Primavera"],s2:["Літо","Summer","Été","Vasara","Zomer","Sommar","Sommer","Suvi","Vasara","Estate"],s3:["Осінь","Autumn","Automne","Ruduo","Herfst","Höst","Herbst","Sügis","Rudens","Autunno"]};
-let L='uk';const LI={uk:0,en:1,fr:2,lt:3,nl:4,sv:5,de:6,et:7,lv:8,it:9};
-const t=(k,...a)=>{let s=(T[k][LI[L]]||T[k][1]);a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
+let L='uk';const LI={uk:0,en:1,'en-US':1,fr:2,lt:3,nl:4,sv:5,de:6,et:7,lv:8,it:9};
+/* English (US): лише те, що відрізняється від британської англійської (en); решта береться з en */
+const US={c1:'Appetizer',c2:'Entrée',kc:'cal',rk:'Recommended {0} cal. ',nm:'Daily target {0} cal. ',eat:'Eaten: {0} cal.',i1:'Last 7 days: {0} cal/day on average ({1}% of target).',i1b:'Last 7 days: {0} cal/day on average.',tt:'Total {0} cal, avg {1} per day',fv:'favorite',ta:'All-time favorites',dh:'Export includes history, weight, favorite and disliked dishes, custom dishes and settings.',s3:'Fall'};
+const UD={'Omelette':'Omelet','Jacket potatoes':'Potatoes boiled in their skins','Cottage cheese bake':'Cottage cheese casserole'};
+const t=(k,...a)=>{let s=(L=='en-US'&&US[k])||T[k][LI[L]]||T[k][1];a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
 
 /* Сховище: localStorage (основне), запасний варіант: куки в кількох частинах; старі куки переносяться автоматично */
 const K='ukr_',def=()=>({p:{g:'',h:0,w:0},m:'',pri:[],dis:[],log:{},rec:{},cus:[],nid:1,wt:[],bk:'',t0:'',lang:'',th:'',hid:[],ov:{}});
@@ -171,7 +191,7 @@ let S=Object.assign(def(),load()||{}),tab='menu',day=0,flt=0,em=0,eid='',rmk=dk(
 if(!S.t0){S.t0=dk(0);save()}
 const all=()=>D.filter(d=>!S.hid.includes(d.id)).map(d=>S.ov[d.id]?Object.assign({},d,S.ov[d.id],{e:''}):d).concat(S.cus.map(c=>({id:c.id,n:c.n,c:c.c,k:c.k,u:1})));
 const dm=id=>all().find(d=>d.id===id);
-const dn=d=>L!='uk'&&d.e?d.e:d.n;
+const dn=d=>L!='uk'&&d.e?(L=='en-US'&&UD[d.e]||d.e):d.n;
 const cnts=()=>{const c={};for(const d in S.log)S.log[d].forEach(i=>c[i]=(c[i]||0)+1);return c};
 const byF=ct=>(a,b)=>(ct[b.id]||0)-(ct[a.id]||0)||dn(a).localeCompare(dn(b),loc());
 const kc=l=>l.reduce((a,i)=>a+(dm(i)?dm(i).k:0),0);
@@ -186,7 +206,7 @@ function wstat(){
 }
 function msg(x){const e=$('t');e.textContent=x;e.style.display='block';clearTimeout(msg.h);msg.h=setTimeout(()=>e.style.display='none',2800)}
 function setL(){
-  const pl=((navigator.languages&&navigator.languages[0])||navigator.language||'uk').slice(0,2).toLowerCase();L=S.lang||(pl in LI?pl:'en');
+  const nl=(navigator.languages&&navigator.languages[0])||navigator.language||'uk',pl=/^en(-us)?$/i.test(nl)?'en-US':nl.slice(0,2).toLowerCase();L=S.lang||(pl in LI?pl:'en');
   document.documentElement.lang=L;document.title=t('ttl');
   document.querySelector('meta[name=description]').content=t('dsc');
   $('h1').textContent=t('h1');$('sub').textContent=t('sub');
@@ -241,40 +261,40 @@ function ins(){
 
 /* Екрани */
 const cform=lg=>`<div class="c"><b>${t(lg?'cf1':'cf0')}</b>
-<input id="cn" placeholder="${t('dnm')}" maxlength="60" style="margin:10px 0 8px">
+<input id="cn" placeholder="${t('dnm')}" maxlength="60" style="margin:.625rem 0 .5rem">
 <div class="row"><select id="cc">${[1,2,3].map(c=>`<option value="${c}">${t('c'+c)}</option>`).join('')}</select><input id="ck" type="number" min="0" max="3000" placeholder="${t('kc')}"></div>
-<button data-a="cadd" data-v="${lg?1:0}" style="width:100%;margin-top:10px">${t(lg?'cb1':'cb0')}</button></div>`;
-const eform=d=>`<div class="c"><input id="en" value="${esc(dn(d))}" maxlength="60" style="margin-bottom:8px"><div class="row"><select id="ec">${[1,2,3].map(c=>`<option value="${c}"${d.c==c?' selected':''}>${t('c'+c)}</option>`).join('')}</select><input id="ek" type="number" min="0" max="3000" value="${d.k}"></div><div class="seg" style="margin-top:10px"><button class="on" data-a="esave" data-v="${d.id}">${t('sv')}</button><button data-a="ecan">${t('cx')}</button></div></div>`;
+<button data-a="cadd" data-v="${lg?1:0}" style="width:100%;margin-top:.625rem">${t(lg?'cb1':'cb0')}</button></div>`;
+const eform=d=>`<div class="c"><input id="en" value="${esc(dn(d))}" maxlength="60" style="margin-bottom:.5rem"><div class="row"><select id="ec">${[1,2,3].map(c=>`<option value="${c}"${d.c==c?' selected':''}>${t('c'+c)}</option>`).join('')}</select><input id="ek" type="number" min="0" max="3000" value="${d.k}"></div><div class="seg" style="margin-top:.625rem"><button class="on" data-a="esave" data-v="${d.id}">${t('sv')}</button><button data-a="ecan">${t('cx')}</button></div></div>`;
 const bar=(n,c,mx,lb)=>`<div class="bar"><div>${esc(n)}</div><div class="bt"><i style="width:${Math.round(c/mx*100)}%"></i></div><b>${lb||c}</b></div>`;
 
 function vMenu(){
   const k=dk(day);if(!S.rec[k]||S.rec[k].some(i=>!dm(i))){gen(k);save()}
   const cf=cnts(),lg=(S.log[k]||[]).filter(dm),ids=S.rec[k].filter(dm),n=norm(),seen=new Set(),ever=new Set(),k14=dk(day+14);
   for(const d in S.log)if(d<k)S.log[d].forEach(x=>{ever.add(x);if(d>=k14)seen.add(x)});
-  return `${wDue()?`<div class="c al"><b>${t('wr')}</b><div class="row" style="margin-top:8px"><input id="wv" type="number" min="30" max="300" step="0.1" value="${S.p.w}"><button class="on" data-a="wsave">${t('sv')}</button></div></div>`:''}
-${bDue()?`<div class="c al"><b>${t('br')}</b><button class="on" data-a="bk" style="width:100%;margin-top:8px">${t('bb')}</button></div>`:''}
+  return `${wDue()?`<div class="c al"><b>${t('wr')}</b><div class="row" style="margin-top:.5rem"><input id="wv" type="number" min="30" max="300" step="0.1" value="${S.p.w}"><button class="on" data-a="wsave">${t('sv')}</button></div></div>`:''}
+${bDue()?`<div class="c al"><b>${t('br')}</b><button class="on" data-a="bk" style="width:100%;margin-top:.5rem">${t('bb')}</button></div>`:''}
 <div class="seg">${[1,0].map(o=>`<button data-a="day" data-v="${o}" class="${day==o?'on':''}">${t(o?'yd':'td')}</button>`).join('')}</div>
 <p class="mu">${dd(day).toLocaleDateString(loc(),{weekday:'long',day:'numeric',month:'long'})}</p>
-<div class="c fw"><b>${t('mode')}</b><div class="seg" style="margin-top:8px">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
+<div class="c fw"><b>${t('mode')}</b><div class="seg" style="margin-top:.5rem">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
 <p class="mu">${pOK()?wstat():t('mh')}</p></div>
 <h2>${t('rec')}</h2>
-${ids.map(i=>{const d=dm(i),e=lg.includes(i),r=[S.pri.includes(i)?'<span class="y">⭐ '+t('fv')+'</span>':'',ever.has(i)?(seen.has(i)?'':'<span class="g">'+t('lo')+'</span>'):'<span class="g">'+t('nv')+'</span>'].filter(Boolean);return`<div class="c row ${e?'done':''}"><div><div class="k">${t('c'+d.c)}${r.map(x=>' <span class="g">·</span> '+x).join('')}</div><div class="n">${esc(dn(d))}</div><span class="mu">${d.k} ${t('kc')}</span></div><button data-a="rec" data-v="${i}" class="${e?'on':''}">${t(e?'ate2':'ate')}</button></div>`}).join('')}
+<div class="grp t3">${ids.map(i=>{const d=dm(i),e=lg.includes(i),r=[S.pri.includes(i)?'<span class="y">⭐ '+t('fv')+'</span>':'',ever.has(i)?(seen.has(i)?'':'<span class="g">'+t('lo')+'</span>'):'<span class="g">'+t('nv')+'</span>'].filter(Boolean);return`<div class="c row ${e?'done':''}"><div><div class="k">${t('c'+d.c)}${r.map(x=>' <span class="g">·</span> '+x).join('')}</div><div class="n">${esc(dn(d))}</div><span class="mu">${d.k} ${t('kc')}</span></div><button data-a="rec" data-v="${i}" class="${e?'on':''}">${t(e?'ate2':'ate')}</button></div>`}).join('')}</div>
 <p class="mu">${t('rk',kc(ids))}${n?t('nm',n):''}${t('eat',kc(lg))}</p>
 ${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><button data-a="gen" data-v="r">${t('ro')}</button></div>`:''}
-<div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
-<div class="c"><b>${t('more')}</b><div class="row" style="margin-top:8px"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).sort(byF(cf)).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
-${lg.length?`<div class="c"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:8px"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
-${cform(1)}<p class="mu">${t('dsh')}</p>`;
+<div class="grp of"><div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
+<div class="c"><b>${t('more')}</b><div class="row" style="margin-top:.5rem"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).sort(byF(cf)).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
+${lg.length?`<div class="c"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:.5rem"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
+${cform(1)}</div><p class="mu">${t('dsh')}</p>`;
 }
 
 function vDishes(){
   const ct=cnts(),l=all().filter(d=>!flt||d.c==flt).sort(byF(ct));
   return `<div class="seg">${[0,1,2,3].map(v=>`<button data-a="flt" data-v="${v}" class="${flt==v?'on':''}">${v?t('c'+v):t('all')}</button>`).join('')}</div>
-<button data-a="em" class="${em?'on':''}" style="width:100%;margin-top:8px">${t(em?'ed':'eb')}</button>
-${em&&S.hid.length?`<button data-a="rsd" style="width:100%;margin-top:8px">${t('rsd',S.hid.length)}</button>`:''}
+<button data-a="em" class="${em?'on':''}" style="width:100%;margin-top:.5rem">${t(em?'ed':'eb')}</button>
+${em&&S.hid.length?`<button data-a="rsd" style="width:100%;margin-top:.5rem">${t('rsd',S.hid.length)}</button>`:''}
 ${T['d'+flt]?`<div class="c"><p class="mu" style="margin:0">${t('d'+flt)}</p></div>`:''}<p class="mu">${t('lg')}</p>
-${l.map(d=>em&&eid==d.id?eform(d):`<div class="c row ${S.dis.includes(d.id)?'dis':''}"><div><b>${esc(dn(d))}</b><div class="mu">${t('c'+d.c)}, ${d.k} ${t('kc')}${ct[d.id]?', '+t('ev',ct[d.id]):''}</div></div><div class="seg">${em?`<button data-a="edit" data-v="${d.id}">✏️</button><button data-a="del" data-v="${d.id}">🗑</button>`:`<button class="p ${S.pri.includes(d.id)?'on':''}" data-a="pri" data-v="${d.id}">⭐</button><button class="x ${S.dis.includes(d.id)?'on':''}" data-a="dis" data-v="${d.id}">🚫</button>`}</div></div>`).join('')}
-${cform(0)}`;
+<div class="grp l">${l.map(d=>em&&eid==d.id?eform(d):`<div class="c row ${S.dis.includes(d.id)?'dis':''}"><div><b>${esc(dn(d))}</b><div class="mu">${t('c'+d.c)}, ${d.k} ${t('kc')}${ct[d.id]?', '+t('ev',ct[d.id]):''}</div></div><div class="seg">${em?`<button data-a="edit" data-v="${d.id}">✏️</button><button data-a="del" data-v="${d.id}">🗑</button>`:`<button class="p ${S.pri.includes(d.id)?'on':''}" data-a="pri" data-v="${d.id}">⭐</button><button class="x ${S.dis.includes(d.id)?'on':''}" data-a="dis" data-v="${d.id}">🚫</button>`}</div></div>`).join('')}
+${cform(0)}</div>`;
 }
 
 function fcast(s){
@@ -291,31 +311,31 @@ function vRep(){
   const tm=tp(cnt,6),ta=tp(tot,6),W=S.wt.slice().sort((a,b)=>a[0]<b[0]?-1:1),cur=sea(new Date().getMonth());
   const ws=W.map(x=>x[1]),lo=Math.min(...ws),r=(Math.max(...ws)-lo)||1;
   return `<div class="row"><button data-a="mn" data-v="-1">‹</button><b>${new Date(Y,M-1,1).toLocaleDateString(loc(),{month:'long',year:'numeric'})}</b><button data-a="mn" data-v="1" ${rmk>=dk(0).slice(0,7)?'disabled':''}>›</button></div>
-<div class="c"><b>${t('rp')}</b><p class="mu">${t('dl',days.length)}. ${days.length?t('tt',kt,Math.round(kt/days.length)):t('no')}</p>
+<div class="grp m"><div class="c"><b>${t('rp')}</b><p class="mu">${t('dl',days.length)}. ${days.length?t('tt',kt,Math.round(kt/days.length)):t('no')}</p>
 <div class="dc" aria-label="${t('dk')}">${dk2.map((v,i)=>`<i style="height:${Math.round(v/mx*100)}%" title="${i+1}: ${v} ${t('kc')}"></i>`).join('')}</div></div>
 <div class="c"><b>${t('tm')}</b>${tm.length?tm.map(([i,c])=>bar(dn(dm(i)),c,tm[0][1])).join(''):`<p class="mu">${t('no')}</p>`}</div>
 <div class="c"><b>${t('ta')}</b>${ta.length?ta.map(([i,c])=>bar(dn(dm(i)),c,ta[0][1])).join(''):`<p class="mu">${t('no')}</p>`}</div>
 <div class="c"><b>${t('fc')}</b>${fcast(cur)}${fcast((cur+1)%4)}</div>
-<div class="c"><b>${t('wp')}</b>${W.length?`${W.length>1?`<svg viewBox="0 0 300 60" width="100%" height="60" role="img"><polyline fill="none" stroke="var(--rd)" stroke-width="2" points="${W.map((x,i)=>(i/(W.length-1)*296+2).toFixed(0)+','+(56-(x[1]-lo)/r*52).toFixed(0)).join(' ')}"/></svg>
-<p class="mu">${t('wc',(W[W.length-1][1]-W[0][1]).toFixed(1))}</p>`:''}${W.slice(-8).reverse().map((x,i,a)=>{const p=W[W.length-1-i-1],dl=p?x[1]-p[1]:0;return`<div class="row" style="margin-top:6px"><span>${new Date(x[0]).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'})}</span><span><b>${x[1]}</b> ${p?`<span class="${dl>0?'up':'dn'}">${dl>0?'+':''}${dl.toFixed(1)}</span>`:''}</span></div>`}).join('')}`:`<p class="mu">${t('no')}</p>`}</div>`;
+<div class="c"><b>${t('wp')}</b>${W.length?`${W.length>1?`<svg class="wg" viewBox="0 0 300 60" preserveAspectRatio="none" role="img"><polyline fill="none" stroke="var(--rd)" stroke-width="2" vector-effect="non-scaling-stroke" points="${W.map((x,i)=>(i/(W.length-1)*296+2).toFixed(0)+','+(56-(x[1]-lo)/r*52).toFixed(0)).join(' ')}"/></svg>
+<p class="mu">${t('wc',(W[W.length-1][1]-W[0][1]).toFixed(1))}</p>`:''}${W.slice(-8).reverse().map((x,i,a)=>{const p=W[W.length-1-i-1],dl=p?x[1]-p[1]:0;return`<div class="row" style="margin-top:.375rem"><span>${new Date(x[0]).toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'})}</span><span><b>${x[1]}</b> ${p?`<span class="${dl>0?'up':'dn'}">${dl>0?'+':''}${dl.toFixed(1)}</span>`:''}</span></div>`}).join('')}`:`<p class="mu">${t('no')}</p>`}</div></div>`;
 }
 
 function vSet(){
   const p=S.p;
-  return `<div class="c"><b>${t('me')}</b>
+  return `<div class="grp m"><div class="c"><b>${t('me')}</b>
 <label>${t('ge')}</label><select id="pg"><option value="">${t('g0')}</option><option value="m"${p.g=='m'?' selected':''}>${t('gm')}</option><option value="f"${p.g=='f'?' selected':''}>${t('gf')}</option></select>
 <label>${t('he')}</label><input id="ph" type="number" min="100" max="250" value="${p.h||''}">
 <label>${t('we')}</label><input id="pw" type="number" min="30" max="300" step="0.1" value="${p.w||''}">
-<button class="on" data-a="saveP" style="width:100%;margin-top:14px">${t('sv')}</button>
+<button class="on" data-a="saveP" style="width:100%;margin-top:.875rem">${t('sv')}</button>
 <p class="mu">${wstat()}</p><p class="mu">${t('hn')}</p></div>
-<div class="c"><label style="margin-top:0">${t('la')}</label><select id="sl">${[['',t('au')],['uk','Українська'],['en','English (UK)'],['fr','Français'],['lt','Lietuvių'],['nl','Nederlands'],['sv','Svenska'],['de','Deutsch'],['et','Eesti'],['lv','Latviešu'],['it','Italiano']].map(([v,x])=>`<option value="${v}"${S.lang==v?' selected':''}>${x}</option>`).join('')}</select>
+<div class="c"><label style="margin-top:0">${t('la')}</label><select id="sl">${[['',t('au')],['uk','Українська'],['en-US','English (US)'],['en','English (UK)'],['fr','Français'],['lt','Lietuvių'],['nl','Nederlands'],['sv','Svenska'],['de','Deutsch'],['et','Eesti'],['lv','Latviešu'],['it','Italiano']].map(([v,x])=>`<option value="${v}"${S.lang==v?' selected':''}>${x}</option>`).join('')}</select>
 <label>${t('th')}</label><select id="sth">${[['',t('au')],['l',t('li')],['cb',t('t1')],['sf',t('t2')],['mt',t('t3')],['lv',t('t4')],['d',t('da')],['pro','👁 '+t('v1')],['deu','👁 '+t('v2')],['tri','👁 '+t('v3')],['mon','👁 '+t('v4')]].map(([v,x])=>`<option value="${v}"${S.th==v?' selected':''}>${x}</option>`).join('')}</select></div>
 <div class="c"><b>${t('dt')}</b><p class="mu">${t('dh')}</p>
 <div class="seg"><button data-a="exp">${t('ex')}</button><button data-a="imp">${t('im')}</button></div>
 <label>${t('fi')}</label><input type="file" id="fi" accept=".json,application/json">
 <label>${t('tx')}</label><textarea id="io" rows="4" placeholder="${t('ph')}"></textarea></div>
 <div class="c"><button data-a="reset" style="width:100%">${t('rs')}</button></div>
-<div class="c"><b>${t('ab')}</b><p class="mu">${t('ds')}</p><p class="mu">${t('lc')} <a href="https://github.com/slovjinika/smakota/blob/HEAD/LICENSE" target="_blank" rel="noopener">LICENSE</a></p><p class="mu"><a href="https://github.com/slovjinika/smakota" target="_blank" rel="noopener">${t('gh')}</a></p></div>`;
+<div class="c"><b>${t('ab')}</b><p class="mu">${t('ds')}</p><p class="mu">${t('lc')} <a href="https://github.com/slovjinika/smakota/blob/HEAD/LICENSE" target="_blank" rel="noopener">LICENSE</a></p><p class="mu"><a href="https://github.com/slovjinika/smakota" target="_blank" rel="noopener">${t('gh')}</a></p></div></div>`;
 }
 
 function R(){
