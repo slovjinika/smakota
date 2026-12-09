@@ -309,7 +309,8 @@ function xpCard(k,lg,ids){
 <div class="xb">${!s.done&&rec>0?`<i class="gh" style="--f:${f}%;--p:${gp.toFixed(1)}%"></i>`:''}<i style="--f:${f}%;--p:${pct.toFixed(1)}%"></i></div>
 <div class="xs">${s.T.map(x=>`<span class="${xp>=x?'r':''}">${x}</span>`).join('')}</div>
 <p class="xm">${s.done?t('xpDone'):t('xpLeft',fmt(left))}</p>
-${nx.length?`<p class="mu">${nx.join(' · ')}</p>`:''}</div>`;
+${nx.length?`<p class="mu">${nx.join(' · ')}</p>`:''}
+${wstat()?`<p class="mu">${wstat()}</p>`:''}</div>`;
 }
 
 function vMenu(){
@@ -321,10 +322,9 @@ ${bDue()?`<div class="c al"><b>${t('br')}</b><button class="on" data-a="bk" styl
 <div class="seg">${[1,0].map(o=>`<button data-a="day" data-v="${o}" class="${day==o?'on':''}">${t(o?'yd':'td')}</button>`).join('')}</div>
 <p class="mu">${dd(day).toLocaleDateString(loc(),{weekday:'long',day:'numeric',month:'long'})}</p>
 ${xpCard(k,lg,ids)}
-<div class="c fw"><b>${t('mode')}</b><div class="seg" style="margin-top:.5rem">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
-<p class="mu">${pOK()?wstat():t('mh')}</p></div>
 <h2>${t('rec')}</h2>
 <p class="mu" style="margin:.25rem 0 0">${t('rk',kc(ids))}</p>
+${wstat()?`<p class="mu" style="margin:.25rem 0 0">${wstat()}</p>`:''}
 <div class="grp t3">${ids.map(i=>{const d=dm(i),e=lg.includes(i),r=[S.pri.includes(i)?'<span class="y">⭐ '+t('fv')+'</span>':'',ever.has(i)?(seen.has(i)?'':'<span class="g">'+t('lo')+'</span>'):'<span class="g">'+t('nv')+'</span>'].filter(Boolean);return`<div class="c row ${e?'done':''}"><div><div class="k">${t('c'+d.c)}${r.map(x=>' <span class="g">·</span> '+x).join('')}</div><div class="n">${esc(dn(d))}</div><span class="mu">${d.k} ${t('kc')}</span></div><button data-a="rec" data-v="${i}" class="${e?'on':''}">${t(e?'ate2':'ate')}</button></div>`}).join('')}</div>
 ${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><button data-a="gen" data-v="r">${t('ro')}</button></div>`:''}
 <div class="grp of"><div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
@@ -374,6 +374,8 @@ function vSet(){
 <label>${t('we')}</label><input id="pw" type="number" min="30" max="300" step="0.1" value="${p.w||''}">
 <button class="on" data-a="saveP" style="width:100%;margin-top:.875rem">${t('sv')}</button>
 <p class="mu">${wstat()}</p><p class="mu">${t('hn')}</p></div>
+<div class="c"><b>${t('mode')}</b><div class="seg" style="margin-top:.5rem">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
+${pOK()?'':`<p class="mu">${t('mh')}</p>`}</div>
 <div class="c"><label style="margin-top:0">${t('la')}</label><select id="sl">${[['',t('au')],['uk','Українська'],['en-US','English (US)'],['en','English (UK)'],['fr','Français'],['lt','Lietuvių'],['nl','Nederlands'],['sv','Svenska'],['de','Deutsch'],['et','Eesti'],['lv','Latviešu'],['it','Italiano']].map(([v,x])=>`<option value="${v}"${S.lang==v?' selected':''}>${x}</option>`).join('')}</select>
 <label>${t('th')}</label><select id="sth">${[['',t('au')],['l',t('li')],['cb',t('t1')],['sf',t('t2')],['mt',t('t3')],['lv',t('t4')],['d',t('da')],['pro','👁 '+t('v1')],['deu','👁 '+t('v2')],['tri','👁 '+t('v3')],['mon','👁 '+t('v4')]].map(([v,x])=>`<option value="${v}"${S.th==v?' selected':''}>${x}</option>`).join('')}</select></div>
 <div class="c"><b>${t('dt')}</b><p class="mu">${t('dh')}</p>
