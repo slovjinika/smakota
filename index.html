@@ -78,6 +78,10 @@ nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0
 .xs span{flex:1;text-align:right}.xs .r{color:var(--rd);font-weight:700}.xp.fin .xs .r{color:var(--ok)}
 .xm{margin:.5rem 0 0;font-size:1.125rem;font-weight:700}
 .xp p.mu{margin:.25rem 0 0}
+/* Блок «З’їдено цього дня» (список страв): виділений кольором теми */
+.c.ea{background:var(--cd);background:color-mix(in srgb,var(--rd) 16%,var(--cd));border-color:var(--rd);box-shadow:inset .25rem 0 0 var(--rd)}
+.c.ea>b{color:var(--rd)}
+.c.ea .mu{color:var(--tx);opacity:.75}
 @keyframes xg{from{width:var(--f,0%)}}
 @media(prefers-reduced-motion:reduce){.xb i{animation:none}}
 .up{color:var(--wn,var(--rd))}
@@ -325,7 +329,7 @@ ${xpCard(k,lg,ids)}
 ${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><button data-a="gen" data-v="r">${t('ro')}</button></div>`:''}
 <div class="grp of"><div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
 <div class="c"><b>${t('more')}</b><div class="row" style="margin-top:.5rem"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).sort(byF(cf)).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
-${lg.length?`<div class="c"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:.5rem"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
+${lg.length?`<div class="c ea"><b>${t('eaten')}</b>${lg.map(i=>`<div class="row" style="margin-top:.5rem"><span>${esc(dn(dm(i)))} <span class="mu">${dm(i).k} ${t('kc')}</span></span><button data-a="rm" data-v="${i}">✕</button></div>`).join('')}</div>`:''}
 ${cform(1)}</div><p class="mu">${t('dsh')}</p>`;
 }
 
