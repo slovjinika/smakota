@@ -65,6 +65,21 @@ nav button.on{background:none;color:var(--rd);font-weight:700;box-shadow:inset 0
 .bt{height:.5rem;background:var(--ln);border-radius:.25rem}.bt i{display:block;height:100%;background:var(--rd);border-radius:.25rem}
 .dc{display:flex;align-items:flex-end;gap:2px;height:4.375rem;margin-top:.5rem}.dc i{flex:1;background:var(--rd);min-height:2px}
 .wg{display:block;width:100%;height:3.75rem}
+.xp .xv{font:700 2rem/1 Palatino,"Palatino Linotype",Georgia,serif;color:var(--rd);margin-top:.125rem}
+.xp .xv small{font:700 1rem/1 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--mu);margin-left:.3rem}
+.xl{flex:none;background:var(--rd);color:var(--on);border-radius:1rem;padding:.25rem .75rem;font-size:.8125rem;font-weight:700;white-space:nowrap}
+.xp.fin .xl{background:var(--ok);color:var(--on)}
+.xb{position:relative;height:1.125rem;margin-top:.625rem;background:var(--ln);border-radius:.5625rem;overflow:hidden}
+.xb i{position:absolute;left:0;top:0;bottom:0;width:var(--p);background:var(--rd);animation:xg .7s ease-out}
+.xb i.gh{background:repeating-linear-gradient(45deg,var(--rd) 0 .25rem,transparent .25rem .5rem);opacity:.4}
+.xp.fin .xb i:not(.gh){background:var(--ok)}
+.xb::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 2px),var(--cd) calc(25% - 2px) 25%);pointer-events:none}
+.xs{display:flex;margin-top:.25rem;font-size:.75rem;color:var(--mu)}
+.xs span{flex:1;text-align:right}.xs .r{color:var(--rd);font-weight:700}.xp.fin .xs .r{color:var(--ok)}
+.xm{margin:.5rem 0 0;font-size:1.125rem;font-weight:700}
+.xp p.mu{margin:.25rem 0 0}
+@keyframes xg{from{width:var(--f,0%)}}
+@media(prefers-reduced-motion:reduce){.xb i{animation:none}}
 .up{color:var(--wn,var(--rd))}
 a{color:var(--rd)}.dn{color:var(--ok)}
 header{order:0}.st{order:1}main{order:3}
@@ -120,6 +135,11 @@ rec:["Рекомендація на день","Recommendation for the day","Reco
 rk:["Рекомендовано {0} ккал. ","Recommended {0} kcal. ","Recommandé : {0} kcal. ","Rekomenduota: {0} kcal. ","Aanbevolen: {0} kcal. ","Rekommenderat: {0} kcal. ","Empfohlen: {0} kcal. ","Soovitatud: {0} kcal. ","Ieteikts: {0} kcal. ","Consigliato: {0} kcal. "],nm:["Добова норма {0} ккал. ","Daily target {0} kcal. ","Objectif quotidien : {0} kcal. ","Dienos norma: {0} kcal. ","Dagdoel: {0} kcal. ","Dagsmål: {0} kcal. ","Tagesziel: {0} kcal. ","Päevanorm: {0} kcal. ","Dienas norma: {0} kcal. ","Obiettivo giornaliero: {0} kcal. "],eat:["З’їдено: {0} ккал.","Eaten: {0} kcal.","Mangé : {0} kcal.","Suvalgyta: {0} kcal.","Gegeten: {0} kcal.","Ätit: {0} kcal.","Gegessen: {0} kcal.","Söödud: {0} kcal.","Apēsts: {0} kcal.","Mangiato: {0} kcal."],
 sm:["🧠 Розумний підбір","🧠 Smart pick","🧠 Choix intelligent","🧠 Išmanus pasirinkimas","🧠 Slimme keuze","🧠 Smart val","🧠 Smarte Auswahl","🧠 Nutikas valik","🧠 Gudrā izvēle","🧠 Scelta smart"],ro:["🎲 Рулетка","🎲 Roulette","🎲 Roulette","🎲 Ruletė","🎲 Roulette","🎲 Roulette","🎲 Zufall","🎲 Ruletk","🎲 Rulete","🎲 Roulette"],
 more:["З’їв ще щось?","Ate something else?","Mangé autre chose ?","Valgėte dar ką nors?","Nog iets gegeten?","Åt du något mer?","Noch etwas gegessen?","Sõid veel midagi?","Vēl kaut ko ēdāt?","Hai mangiato altro?"],add:["Додати","Add","Ajouter","Pridėti","Toevoegen","Lägg till","Hinzufügen","Lisa","Pievienot","Aggiungi"],eaten:["З’їдено цього дня","Eaten this day","Mangé ce jour","Suvalgyta tą dieną","Gegeten op deze dag","Ätit denna dag","An diesem Tag gegessen","Selle päeva söödud","Šajā dienā apēsts","Mangiato in questo giorno"],
+xpLv:["Рівень {0}/{1}","Level {0}/{1}","Niveau {0}/{1}","Lygis {0}/{1}","Level {0}/{1}","Nivå {0}/{1}","Level {0}/{1}","Tase {0}/{1}","Līmenis {0}/{1}","Livello {0}/{1}"],xpLeft:["Ще з’їсти: {0} ккал","Still to eat: {0} kcal","Reste à manger : {0} kcal","Dar reikia suvalgyti: {0} kcal","Nog te eten: {0} kcal","Kvar att äta: {0} kcal","Noch zu essen: {0} kcal","Veel süüa: {0} kcal","Vēl jāapēd: {0} kcal","Ancora da mangiare: {0} kcal"],
+xpDone:["Норму виконано! 🏆","Daily target reached! 🏆","Objectif atteint ! 🏆","Dienos norma pasiekta! 🏆","Dagdoel bereikt! 🏆","Dagsmålet nått! 🏆","Tagesziel erreicht! 🏆","Päevanorm täis! 🏆","Dienas norma sasniegta! 🏆","Obiettivo raggiunto! 🏆"],xpOver:["Понад норму: +{0} ккал","Over target: +{0} kcal","Au-dessus de l’objectif : +{0} kcal","Virš normos: +{0} kcal","Boven het doel: +{0} kcal","Över målet: +{0} kcal","Über dem Ziel: +{0} kcal","Üle normi: +{0} kcal","Virs normas: +{0} kcal","Oltre l’obiettivo: +{0} kcal"],
+xpNext:["До рівня {0}: ще {1} ккал","{1} kcal to level {0}","Encore {1} kcal avant le niveau {0}","Iki {0} lygio: dar {1} kcal","Nog {1} kcal tot level {0}","Nivå {0} om {1} kcal","Noch {1} kcal bis Level {0}","Tase {0}: veel {1} kcal","Līdz {0}. līmenim: vēl {1} kcal","Mancano {1} kcal al livello {0}"],xpRec:["Рекомендовані страви: +{0} ккал","Recommended dishes: +{0} kcal","Plats recommandés : +{0} kcal","Rekomenduoti patiekalai: +{0} kcal","Aanbevolen gerechten: +{0} kcal","Rekommenderade rätter: +{0} kcal","Empfohlene Gerichte: +{0} kcal","Soovitatud road: +{0} kcal","Ieteiktie ēdieni: +{0} kcal","Piatti consigliati: +{0} kcal"],
+xpUp:["🎉 Рівень {0}!","🎉 Level {0}!","🎉 Niveau {0} !","🎉 {0} lygis!","🎉 Level {0}!","🎉 Nivå {0}!","🎉 Level {0}!","🎉 Tase {0}!","🎉 {0}. līmenis!","🎉 Livello {0}!"],
+xpHint:["Вкажіть стать, зріст і вагу в налаштуваннях, щоб з’явилася шкала рівня.","Set gender, height and weight in Settings to see your level bar.","Indiquez sexe, taille et poids dans les réglages pour voir la barre de niveau.","Nustatymuose nurodykite lytį, ūgį ir svorį, kad matytumėte lygio juostą.","Vul geslacht, lengte en gewicht in bij Instellingen om de levelbalk te zien.","Ange kön, längd och vikt i Inställningar för att se nivåfältet.","Geben Sie in den Einstellungen Geschlecht, Größe und Gewicht an, um die Level-Leiste zu sehen.","Sisesta seadetes sugu, pikkus ja kaal, et näha tasemeriba.","Iestatījumos norādiet dzimumu, augumu un svaru, lai redzētu līmeņa joslu.","Imposta sesso, altezza e peso nelle impostazioni per vedere la barra del livello."],
 cf1:["Немає в списку? Додайте свою страву","Not on the list? Add your own dish","Absent de la liste ? Ajoutez votre plat","Nėra sąraše? Pridėkite savo patiekalą","Niet in de lijst? Voeg je eigen gerecht toe","Saknas i listan? Lägg till din egen rätt","Nicht in der Liste? Eigenes Gericht hinzufügen","Pole nimekirjas? Lisa oma roog","Nav sarakstā? Pievienojiet savu ēdienu","Non è in elenco? Aggiungi il tuo piatto"],cf0:["Додати свою страву","Add your own dish","Ajouter votre plat","Pridėti savo patiekalą","Eigen gerecht toevoegen","Lägg till egen rätt","Eigenes Gericht hinzufügen","Lisa oma roog","Pievienot savu ēdienu","Aggiungi il tuo piatto"],dnm:["Назва страви","Dish name","Nom du plat","Patiekalo pavadinimas","Naam van het gerecht","Rättens namn","Name des Gerichts","Roa nimi","Ēdiena nosaukums","Nome del piatto"],
 cb1:["Додати і відмітити як з’їдене","Add and mark as eaten","Ajouter et marquer comme mangé","Pridėti ir pažymėti kaip suvalgytą","Toevoegen en als gegeten markeren","Lägg till och markera som ätet","Hinzufügen und als gegessen markieren","Lisa ja märgi söödud","Pievienot un atzīmēt kā apēstu","Aggiungi e segna come mangiato"],cb0:["Додати до списку","Add to list","Ajouter à la liste","Pridėti į sąrašą","Aan lijst toevoegen","Lägg till i listan","Zur Liste hinzufügen","Lisa nimekirja","Pievienot sarakstam","Aggiungi all’elenco"],need:["Вкажіть назву та калорійність","Enter name and calories","Indiquez le nom et les calories","Įveskite pavadinimą ir kalorijas","Vul naam en calorieën in","Ange namn och kalorier","Name und Kalorien eingeben","Sisesta nimi ja kalorid","Ievadiet nosaukumu un kalorijas","Inserisci nome e calorie"],added:["Страву додано","Dish added","Plat ajouté","Patiekalas pridėtas","Gerecht toegevoegd","Rätten har lagts till","Gericht hinzugefügt","Roog lisatud","Ēdiens pievienots","Piatto aggiunto"],
 all:["Усі","All","Tous","Visi","Alle","Alla","Alle","Kõik","Visi","Tutti"],lg:["⭐ рекомендувати частіше, 🚫 не рекомендувати зовсім.","⭐ recommend more often, 🚫 never recommend.","⭐ à recommander plus souvent, 🚫 ne jamais recommander.","⭐ rekomenduoti dažniau, 🚫 niekada nerekomenduoti.","⭐ vaker aanbevelen, 🚫 nooit aanbevelen.","⭐ rekommendera oftare, 🚫 rekommendera aldrig.","⭐ öfter empfehlen, 🚫 nie empfehlen.","⭐ soovita sagedamini, 🚫 ära kunagi soovita.","⭐ ieteikt biežāk, 🚫 nekad neieteikt.","⭐ consiglia più spesso, 🚫 non consigliare mai."],
@@ -156,9 +176,11 @@ eb:["✏️ Редагувати список","✏️ Edit list","✏️ Modifi
 v1:["Протанопія","Protanopia","Protanopie","Protanopija","Protanopie","Protanopi","Protanopie","Protanoopia","Protanopija","Protanopia"],v2:["Дейтеранопія","Deuteranopia","Deutéranopie","Deuteranopija","Deuteranopie","Deuteranopi","Deuteranopie","Deuteranoopia","Deuteranopija","Deuteranopia"],v3:["Тританопія","Tritanopia","Tritanopie","Tritanopija","Tritanopie","Tritanopi","Tritanopie","Tritanoopia","Tritanopija","Tritanopia"],v4:["Монохромна","Monochrome","Monochrome","Monochromė","Monochroom","Monokrom","Monochrom","Monokroom","Monohroma","Monocromatico"],s0:["Зима","Winter","Hiver","Žiema","Winter","Vinter","Winter","Talv","Ziema","Inverno"],s1:["Весна","Spring","Printemps","Pavasaris","Lente","Vår","Frühling","Kevad","Pavasaris","Primavera"],s2:["Літо","Summer","Été","Vasara","Zomer","Sommar","Sommer","Suvi","Vasara","Estate"],s3:["Осінь","Autumn","Automne","Ruduo","Herfst","Höst","Herbst","Sügis","Rudens","Autunno"]};
 let L='uk';const LI={uk:0,en:1,'en-US':1,fr:2,lt:3,nl:4,sv:5,de:6,et:7,lv:8,it:9};
 /* English (US): лише те, що відрізняється від британської англійської (en); решта береться з en */
-const US={c1:'Appetizer',c2:'Entrée',kc:'cal',rk:'Recommended {0} cal. ',nm:'Daily target {0} cal. ',eat:'Eaten: {0} cal.',i1:'Last 7 days: {0} cal/day on average ({1}% of target).',i1b:'Last 7 days: {0} cal/day on average.',tt:'Total {0} cal, avg {1} per day',fv:'favorite',ta:'All-time favorites',dh:'Export includes history, weight, favorite and disliked dishes, custom dishes and settings.',s3:'Fall'};
+const US={c1:'Appetizer',c2:'Entrée',kc:'cal',rk:'Recommended {0} cal. ',xpLeft:'Still to eat: {0} cal',xpNext:'{1} cal to level {0}',xpRec:'Recommended dishes: +{0} cal',xpOver:'Over target: +{0} cal',nm:'Daily target {0} cal. ',eat:'Eaten: {0} cal.',i1:'Last 7 days: {0} cal/day on average ({1}% of target).',i1b:'Last 7 days: {0} cal/day on average.',tt:'Total {0} cal, avg {1} per day',fv:'favorite',ta:'All-time favorites',dh:'Export includes history, weight, favorite and disliked dishes, custom dishes and settings.',s3:'Fall'};
 const UD={'Omelette':'Omelet','Jacket potatoes':'Potatoes boiled in their skins','Cottage cheese bake':'Cottage cheese casserole'};
-const t=(k,...a)=>{let s=(L=='en-US'&&US[k])||T[k][LI[L]]||T[k][1];a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
+/* Українська: жіноча форма, якщо в налаштуваннях обрано стать «жіноча» */
+const UF={ate:'З’їла',ate2:'✓ З’їла',more:'З’їла ще щось?'};
+const t=(k,...a)=>{let s=(L=='uk'&&S.p.g=='f'&&UF[k])||(L=='en-US'&&US[k])||T[k][LI[L]]||T[k][1];a.forEach((x,i)=>s=s.replace('{'+i+'}',x));return s};
 
 /* Сховище: localStorage (основне), запасний варіант: куки в кількох частинах; старі куки переносяться автоматично */
 const K='ukr_',def=()=>({p:{g:'',h:0,w:0},m:'',pri:[],dis:[],log:{},rec:{},cus:[],nid:1,wt:[],bk:'',t0:'',lang:'',th:'',hid:[],ov:{}});
@@ -199,6 +221,9 @@ const tp=(cnt,n)=>Object.entries(cnt).filter(([i])=>dm(i)).sort((a,b)=>b[1]-a[1]
 const sea=m=>[0,0,1,1,1,2,2,2,3,3,3,0][m];
 const pOK=()=>S.p.g&&S.p.h>=100&&S.p.h<=250&&S.p.w>=30&&S.p.w<=300;
 const norm=()=>{if(!pOK())return 0;const{g,h,w}=S.p;return Math.round((10*w+6.25*h-150+(g=='m'?5:-161))*1.4*({lose:.8,gain:1.15}[S.m]||1))};
+const fmt=x=>x.toLocaleString(loc()),xpv={};
+/* Гейміфікація: з’їдені ккал = «досвід»; шкала рівня = добова норма, 4 рівні по чверті норми */
+const xps=k=>{const n=norm(),xp=kc(S.log[k]||[]);if(!n)return{xp,n:0,lv:0,done:false,T:[]};const T=[1,2,3,4].map(i=>Math.round(n*i/4));return{xp,n,T,lv:Math.min(4,1+T.slice(0,3).filter(x=>xp>=x).length),done:xp>=n}};
 function wstat(){
   if(!pOK())return'';
   const{h,w}=S.p,m=(h/100)*(h/100),lo=18.5*m,hi=24.9*m,b=(w/m).toFixed(1);
@@ -267,6 +292,22 @@ const cform=lg=>`<div class="c"><b>${t(lg?'cf1':'cf0')}</b>
 const eform=d=>`<div class="c"><input id="en" value="${esc(dn(d))}" maxlength="60" style="margin-bottom:.5rem"><div class="row"><select id="ec">${[1,2,3].map(c=>`<option value="${c}"${d.c==c?' selected':''}>${t('c'+c)}</option>`).join('')}</select><input id="ek" type="number" min="0" max="3000" value="${d.k}"></div><div class="seg" style="margin-top:.625rem"><button class="on" data-a="esave" data-v="${d.id}">${t('sv')}</button><button data-a="ecan">${t('cx')}</button></div></div>`;
 const bar=(n,c,mx,lb)=>`<div class="bar"><div>${esc(n)}</div><div class="bt"><i style="width:${Math.round(c/mx*100)}%"></i></div><b>${lb||c}</b></div>`;
 
+function xpCard(k,lg,ids){
+  const s=xps(k),xp=s.xp,cap=`⚡ ${t('eaten')}`;
+  if(!s.n)return `<div class="c xp"><div class="k">${cap}</div><div class="xv">${fmt(xp)}<small>${t('kc')}</small></div><p class="mu">${t('xpHint')}</p><button data-a="tab" data-v="set" style="margin-top:.5rem">⚙️ ${t('n4')}</button></div>`;
+  const left=s.n-xp,rec=day?0:kc(ids.filter(i=>!lg.includes(i))),pct=Math.min(100,xp/s.n*100),gp=Math.min(100,(xp+rec)/s.n*100),f=(xpv[k]||0).toFixed(1),nx=[];
+  xpv[k]=pct;
+  if(!s.done&&s.lv<4)nx.push(t('xpNext',s.lv+1,fmt(s.T[s.lv-1]-xp)));
+  if(!s.done&&rec>0)nx.push(t('xpRec',fmt(rec)));
+  if(s.done&&xp>s.n)nx.push(t('xpOver',fmt(xp-s.n)));
+  return `<div class="c xp${s.done?' fin':''}">
+<div class="row"><div><div class="k">${cap}</div><div class="xv">${fmt(xp)}<small>${t('kc')}</small></div></div><span class="xl">${s.done?'🏆 ':''}${t('xpLv',s.lv,4)}</span></div>
+<div class="xb">${!s.done&&rec>0?`<i class="gh" style="--f:${f}%;--p:${gp.toFixed(1)}%"></i>`:''}<i style="--f:${f}%;--p:${pct.toFixed(1)}%"></i></div>
+<div class="xs">${s.T.map(x=>`<span class="${xp>=x?'r':''}">${x}</span>`).join('')}</div>
+<p class="xm">${s.done?t('xpDone'):t('xpLeft',fmt(left))}</p>
+${nx.length?`<p class="mu">${nx.join(' · ')}</p>`:''}</div>`;
+}
+
 function vMenu(){
   const k=dk(day);if(!S.rec[k]||S.rec[k].some(i=>!dm(i))){gen(k);save()}
   const cf=cnts(),lg=(S.log[k]||[]).filter(dm),ids=S.rec[k].filter(dm),n=norm(),seen=new Set(),ever=new Set(),k14=dk(day+14);
@@ -275,11 +316,12 @@ function vMenu(){
 ${bDue()?`<div class="c al"><b>${t('br')}</b><button class="on" data-a="bk" style="width:100%;margin-top:.5rem">${t('bb')}</button></div>`:''}
 <div class="seg">${[1,0].map(o=>`<button data-a="day" data-v="${o}" class="${day==o?'on':''}">${t(o?'yd':'td')}</button>`).join('')}</div>
 <p class="mu">${dd(day).toLocaleDateString(loc(),{weekday:'long',day:'numeric',month:'long'})}</p>
+${xpCard(k,lg,ids)}
 <div class="c fw"><b>${t('mode')}</b><div class="seg" style="margin-top:.5rem">${[['lose','ml'],['normal','mn'],['gain','mg']].map(([v,x])=>`<button data-a="mode" data-v="${v}" class="${S.m==v?'on':''}" ${pOK()?'':'disabled'}>${t(x)}</button>`).join('')}</div>
 <p class="mu">${pOK()?wstat():t('mh')}</p></div>
 <h2>${t('rec')}</h2>
+<p class="mu" style="margin:.25rem 0 0">${t('rk',kc(ids))}</p>
 <div class="grp t3">${ids.map(i=>{const d=dm(i),e=lg.includes(i),r=[S.pri.includes(i)?'<span class="y">⭐ '+t('fv')+'</span>':'',ever.has(i)?(seen.has(i)?'':'<span class="g">'+t('lo')+'</span>'):'<span class="g">'+t('nv')+'</span>'].filter(Boolean);return`<div class="c row ${e?'done':''}"><div><div class="k">${t('c'+d.c)}${r.map(x=>' <span class="g">·</span> '+x).join('')}</div><div class="n">${esc(dn(d))}</div><span class="mu">${d.k} ${t('kc')}</span></div><button data-a="rec" data-v="${i}" class="${e?'on':''}">${t(e?'ate2':'ate')}</button></div>`}).join('')}</div>
-<p class="mu">${t('rk',kc(ids))}${n?t('nm',n):''}${t('eat',kc(lg))}</p>
 ${day==0?`<div class="seg"><button data-a="gen" data-v="s">${t('sm')}</button><button data-a="gen" data-v="r">${t('ro')}</button></div>`:''}
 <div class="grp of"><div class="c"><b>🧠 ${t('ib')}</b>${ins().map(x=>`<p class="mu">${esc(x)}</p>`).join('')}</div>
 <div class="c"><b>${t('more')}</b><div class="row" style="margin-top:.5rem"><select id="ex">${[1,2,3].map(c=>`<optgroup label="${t('c'+c)}">${all().filter(d=>d.c==c).sort(byF(cf)).map(d=>`<option value="${d.id}">${esc(dn(d))} (${d.k})</option>`).join('')}</optgroup>`).join('')}</select><button data-a="add">${t('add')}</button></div></div>
@@ -367,7 +409,7 @@ function doImp(){
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-a]');if(!b||b.disabled)return;
   const a=b.dataset.a,v=b.dataset.v,k=dk(day);
-  const tg=(arr,x)=>{const i=arr.indexOf(x);i<0?arr.push(x):arr.splice(i,1)};
+  const tg=(arr,x)=>{const i=arr.indexOf(x);i<0?arr.push(x):arr.splice(i,1)},x0=xps(k);
   if(a=='tab'){tab=v;R();scrollTo(0,0);return}
   if(a=='exp'){dl();return}
   if(a=='imp'){doImp();return}
@@ -417,6 +459,7 @@ document.addEventListener('click',e=>{
     S.p={g:$('pg').value,h:+$('ph').value,w:+$('pw').value};
     if(!pOK()){S.m='';msg(t('bad'))}else{upW(S.p.w);msg(t('svd'))}
   }
+  if(a=='rec'||a=='add'||a=='cadd'){const x1=xps(k);if(x1.n&&x1.done&&!x0.done)msg(t('xpDone'));else if(x1.n&&x1.lv>x0.lv)msg(t('xpUp',x1.lv))}
   save();R();
 });
 document.addEventListener('change',e=>{
